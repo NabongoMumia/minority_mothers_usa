@@ -1,0 +1,2175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MINORITY MOTHERS - USA : Together in Motherhood.Stronger in Community.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#073763',
+              dark: '#052747',
+              light: '#0d4d88',
+            },
+            skybrand: {
+              DEFAULT: '#0FA8E1',
+              hover: '#087fae',
+              tint: '#F0F5FA',
+              soft: '#f7fbfe',
+            },
+            plum: {
+              DEFAULT: '#8B5496',
+              dark: '#6f3e79',
+            },
+          },
+          fontFamily: {
+            sans: ['"Open Sans"', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          boxShadow: {
+            card: '0 6px 24px rgba(0, 45, 85, 0.06)',
+            cardHover: '0 14px 32px rgba(7, 55, 99, 0.12)',
+            nav: '0 4px 20px rgba(7, 55, 99, 0.07)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Core Brand Variables & Typography */
+    :root {
+      --navy: #073763;
+      --sky: #0FA8E1;
+      --sky-hover: #087fae;
+      --plum: #8B5496;
+      --slate-dark: #1e293b;
+      --slate-muted: #334155;
+      --ice-bg: #F0F5FA;
+      --soft-bg: #f7fbfe;
+      --border-light: #e5eaf0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Open Sans', sans-serif;
+      color: #1e293b;
+      background-color: #ffffff;
+    }
+
+    /* 3D Flip Box Component (Matching Isuroon's Interactive Flip-Box Grid) */
+    .flip-card {
+      perspective: 1100px;
+      height: 295px;
+      cursor: pointer;
+    }
+
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+
+    .flip-card:hover .flip-card-inner,
+    .flip-card:focus-within .flip-card-inner,
+    .flip-card.flipped .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-card-front,
+    .flip-card-back {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      border-radius: 16px;
+      padding: 1.75rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 24px rgba(0, 45, 85, 0.06);
+      border: 1px solid #e5eaf0;
+    }
+
+    .flip-card-front {
+      background: #ffffff;
+      color: #073763;
+    }
+
+    .flip-card-back {
+      background: linear-gradient(145deg, #073763 0%, #0b4a84 100%);
+      color: #ffffff;
+      transform: rotateY(180deg);
+      border-color: #073763;
+    }
+
+    /* Multi-level Dropdown Menu */
+    .nav-dropdown {
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: all 0.22s ease;
+    }
+
+    .group:hover .nav-dropdown,
+    .group:focus-within .nav-dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    /* Page Transition */
+    .page-view {
+      display: none;
+      animation: fadeSlideUp 0.35s ease forwards;
+    }
+
+    .page-view.active {
+      display: block;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Form Focus States matching Isuroon / WPCode */
+    .brand-input {
+      width: 100%;
+      border: 1.5px solid #d5dfe9;
+      border-radius: 10px;
+      padding: 0.68rem 0.95rem;
+      font-size: 0.95rem;
+      color: #1e293b;
+      background-color: #ffffff;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .brand-input:focus {
+      outline: none;
+      border-color: #0FA8E1;
+      box-shadow: 0 0 0 3.5px rgba(15, 168, 225, 0.18);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F0F5FA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #b7c9dc;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #073763;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-skybrand selection:text-white">
+
+  <!-- Top Announcement / Helpline Bar -->
+  <div class="bg-[#073763] text-white text-xs sm:text-sm py-2 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-medium">
+        <span class="inline-block w-2 h-2 rounded-full bg-[#0FA8E1] animate-pulse"></span>
+        <span>Seamless access for every family — Multilingual, culturally responsive support across the U.S.</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="tel:18005556684" class="hover:text-[#0FA8E1] transition font-semibold flex items-center gap-1.5">
+          <svg class="w-3.5 h-3.5 text-[#0FA8E1]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+          <span>24/7 Family Helpline: (800) 555-MOTH</span>
+        </a>
+        <button onclick="openSupportModal('Crisis & Immediate Safety')" class="hidden md:inline-flex items-center text-xs bg-white/10 hover:bg-[#8B5496] px-2.5 py-0.5 rounded-full transition font-semibold">
+          Urgent Help
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#e5eaf0] shadow-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between min-h-[5.5rem] py-2 gap-4">
+
+        <!-- Custom Brand Logo: MINORITY MOTHERS- USA -->
+        <a href="#home" onclick="navigateTo('home')" class="flex items-center gap-3.5 sm:gap-4 group focus:outline-none shrink-0">
+          <img
+            src="images/static/logo1.png"
+            alt="logo1.png"
+            class="w-14 h-14 sm:w-16 sm:h-16 rounded-xl object-contain shrink-0 group-hover:scale-105 transition-transform"
+          />
+          <div class="flex flex-col justify-center">
+            <span class="text-base sm:text-xl font-extrabold tracking-tight text-[#073763] leading-tight whitespace-nowrap">
+              MINORITY MOTHERS <span class="text-[#0FA8E1]">USA</span>
+            </span>
+            <span class="text-[10px] sm:text-[11px] font-bold tracking-wider uppercase text-[#8B5496] leading-snug mt-0.5 max-w-[230px] sm:max-w-[260px]">
+              Together in Motherhood, Stronger in Community.
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links with Multi-Level Dropdowns -->
+        <nav class="hidden xl:flex items-center space-x-1" aria-label="Primary Navigation">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-[#073763] hover:text-[#0FA8E1] hover:bg-[#F0F5FA] transition">
+            Home
+          </button>
+
+          <!-- About Us Dropdown -->
+          <div class="relative group">
+            <button onclick="navigateTo('about')" data-nav="about" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-[#073763] hover:text-[#0FA8E1] hover:bg-[#F0F5FA] transition inline-flex items-center gap-1">
+              <span>About Us</span>
+              <svg class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </button>
+            <div class="nav-dropdown absolute left-0 mt-1 w-60 bg-white rounded-xl shadow-cardHover border border-[#e5eaf0] py-2 z-50">
+              <button onclick="navigateTo('about', 'mission-section')" class="w-full text-left px-4 py-2.5 text-sm text-[#1e293b] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-medium transition">Mission, Vision &amp; Model</button>
+              <button onclick="navigateTo('about', 'values-section')" class="w-full text-left px-4 py-2.5 text-sm text-[#1e293b] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-medium transition">Culturally Responsive Approach</button>
+              <button onclick="navigateTo('about', 'leadership-section')" class="w-full text-left px-4 py-2.5 text-sm text-[#1e293b] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-medium transition">Leadership &amp; Care Navigators</button>
+            </div>
+          </div>
+
+          <!-- Programs & Services Dropdown -->
+          <div class="relative group">
+            <button onclick="navigateTo('programs')" data-nav="programs" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-[#073763] hover:text-[#0FA8E1] hover:bg-[#F0F5FA] transition inline-flex items-center gap-1">
+              <span>Programs &amp; Services</span>
+              <svg class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </button>
+            <div class="nav-dropdown absolute left-0 mt-1 w-72 bg-white rounded-xl shadow-cardHover border border-[#e5eaf0] py-2 z-50">
+              <button onclick="navigateTo('programs', 'all')" class="w-full text-left px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#8B5496] hover:bg-[#F0F5FA]">View All 7 Core Pillars »</button>
+              <div class="border-t border-[#e5eaf0] my-1"></div>
+              <button onclick="navigateTo('programs', 'maternal')" class="w-full text-left px-4 py-2 text-sm text-[#1e293b] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-medium">Maternal &amp; Child Health</button>
+              <button onclick="navigateTo('programs', 'housing')" class="w-full text-left px-4 py-2 text-sm text-[#1e293b] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-medium">Housing &amp; Rental Stability</button>
+              <button onclick="navigateTo('programs', 'food')" class="w-full text-left px-4 py-2 text-sm text-[#1e293b] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-medium">Culturally Appropriate Food Access</button>
+              <button onclick="navigateTo('programs', 'mental')" class="w-full text-left px-4 py-2 text-sm text-[#1e293b] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-medium">Behavioral &amp; Mental Wellness</button>
+              <button onclick="navigateTo('programs', 'youth')" class="w-full text-left px-4 py-2 text-sm text-[#1e293b] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-medium">Youth &amp; Parenting Support</button>
+              <button onclick="navigateTo('programs', 'economic')" class="w-full text-left px-4 py-2 text-sm text-[#1e293b] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-medium">Women's Economic Mobility</button>
+              <button onclick="navigateTo('programs', 'safety')" class="w-full text-left px-4 py-2 text-sm text-[#1e293b] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-medium">Crisis &amp; Safety Advocacy</button>
+            </div>
+          </div>
+
+          <button onclick="navigateTo('impact')" data-nav="impact" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-[#073763] hover:text-[#0FA8E1] hover:bg-[#F0F5FA] transition">
+            Impact
+          </button>
+
+          <!-- Board & Governance Dropdown -->
+          <div class="relative group">
+            <button onclick="navigateTo('board')" data-nav="board" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-[#073763] hover:text-[#0FA8E1] hover:bg-[#F0F5FA] transition inline-flex items-center gap-1">
+              <span>Board &amp; Governance</span>
+              <svg class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+            </button>
+            <div class="nav-dropdown absolute left-0 mt-1 w-64 bg-white rounded-xl shadow-cardHover border border-[#e5eaf0] py-2 z-50">
+              <button onclick="navigateTo('board', 'board-overview')" class="w-full text-left px-4 py-2.5 text-sm text-[#1e293b] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-medium">Board Responsibilities &amp; Charter</button>
+              <button onclick="navigateTo('board', 'board-form-section')" class="w-full text-left px-4 py-2.5 text-sm text-[#073763] hover:bg-[#F0F5FA] hover:text-[#0FA8E1] font-bold">Board Qualification Form »</button>
+            </div>
+          </div>
+
+          <button onclick="navigateTo('involved')" data-nav="involved" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-[#073763] hover:text-[#0FA8E1] hover:bg-[#F0F5FA] transition">
+            Get Involved
+          </button>
+
+          <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link px-3 py-2 rounded-lg text-sm font-semibold text-[#073763] hover:text-[#0FA8E1] hover:bg-[#F0F5FA] transition">
+            Contact
+          </button>
+        </nav>
+
+        <!-- Action Buttons: Find Support & Donate -->
+        <div class="hidden sm:flex items-center gap-3 shrink-0">
+          <button onclick="openSupportModal()" class="px-4 py-2.5 rounded-full text-sm font-bold text-[#073763] bg-[#F0F5FA] hover:bg-[#e1ecf7] border border-[#cfe0f0] transition flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-[#0FA8E1]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>
+            <span>Find Support</span>
+          </button>
+          <button onclick="openDonateModal()" class="px-5 py-2.5 rounded-full text-sm font-bold text-white bg-[#0FA8E1] hover:bg-[#087fae] shadow-sm hover:shadow transition flex items-center gap-1.5">
+            <span>Donate</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </button>
+        </div>
+
+        <!-- Mobile Hamburger Trigger -->
+        <div class="flex xl:hidden items-center gap-2 shrink-0">
+          <button onclick="openSupportModal()" class="sm:hidden px-3 py-1.5 rounded-full text-xs font-bold text-[#073763] bg-[#F0F5FA] border border-[#cfe0f0]">
+            Support
+          </button>
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="p-2.5 rounded-xl text-[#073763] hover:bg-[#F0F5FA] focus:outline-none">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-Down Menu -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-[#e5eaf0] px-4 pt-3 pb-6 space-y-1 shadow-lg">
+      <button onclick="navigateTo('home'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-[#073763] hover:bg-[#F0F5FA]">Home</button>
+      <button onclick="navigateTo('about'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-[#073763] hover:bg-[#F0F5FA]">About Us</button>
+      <button onclick="navigateTo('programs'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-[#073763] hover:bg-[#F0F5FA]">Programs &amp; Services</button>
+      <button onclick="navigateTo('impact'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-[#073763] hover:bg-[#F0F5FA]">Impact</button>
+      <button onclick="navigateTo('board'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-[#073763] hover:bg-[#F0F5FA]">Board &amp; Governance (Qualification Form)</button>
+      <button onclick="navigateTo('involved'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-[#073763] hover:bg-[#F0F5FA]">Get Involved</button>
+      <button onclick="navigateTo('contact'); toggleMobileMenu()" class="block w-full text-left px-4 py-2.5 rounded-xl font-semibold text-[#073763] hover:bg-[#F0F5FA]">Contact</button>
+      <div class="pt-3 flex flex-col sm:flex-row gap-2.5 px-2">
+        <button onclick="openSupportModal(); toggleMobileMenu()" class="w-full py-3 rounded-full text-center font-bold text-[#073763] bg-[#F0F5FA] border border-[#cfe0f0]">Find Support</button>
+        <button onclick="openDonateModal(); toggleMobileMenu()" class="w-full py-3 rounded-full text-center font-bold text-white bg-[#0FA8E1]">Donate Now</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       MAIN MULTI-PAGE ROUTER CONTAINER
+  ====================================================================== -->
+  <main id="app-content">
+
+    <!-- ===================================================================
+         PAGE 1: HOME PAGE
+    ==================================================================== -->
+    <section id="page-home" class="page-view active">
+      <!-- Hero Section -->
+      <div class="relative overflow-hidden bg-gradient-to-br from-[#F0F5FA] via-[#f7fbfe] to-[#e6f3fc] border-b border-[#e5eaf0]">
+        <!-- Subtle Decorative Background Shapes -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#0FA8E1]/10 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-10 w-72 h-72 rounded-full bg-[#8B5496]/10 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-22">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <!-- Left Content Column -->
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#d6e4f2] shadow-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#8B5496]"></span>
+                <span class="text-xs sm:text-sm font-bold tracking-wide text-[#073763]">Together in Motherhood, Stronger in Community..</span>
+              </div>
+
+              <h1 class="text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold text-[#073763] leading-[1.14] tracking-tight">
+                Empowering Minority Mothers, Strengthening Families
+              </h1>
+
+              <p class="text-base sm:text-lg text-[#334155] leading-relaxed max-w-2xl">
+                Culturally responsive, whole-family support that helps mothers and families move seamlessly from
+                <span class="font-bold text-[#073763]">Emergency</span>
+                <span class="text-[#0FA8E1] font-bold">→</span>
+                <span class="font-bold text-[#073763]">Recovery</span>
+                <span class="text-[#0FA8E1] font-bold">→</span>
+                <span class="font-bold text-[#073763]">Self-Sufficiency</span>—all under one trusted roof.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <button onclick="openSupportModal()" class="px-7 py-3.5 rounded-full bg-[#0FA8E1] hover:bg-[#087fae] text-white font-bold text-base shadow-md hover:shadow-lg transition flex items-center gap-2">
+                  <span>Find Support</span>
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                </button>
+                <button onclick="openDonateModal()" class="px-7 py-3.5 rounded-full bg-white hover:bg-[#073763] text-[#073763] hover:text-white border-2 border-[#073763] font-bold text-base transition">
+                  Donate Now
+                </button>
+              </div>
+
+              <!-- Trust Micro-Badges -->
+              <div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-[#334155]">
+                <div class="flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-[#0FA8E1]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                  <span>100% Confidential &amp; Free</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-[#0FA8E1]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                  <span>Multilingual Care Navigators</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <svg class="w-4 h-4 text-[#0FA8E1]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                  <span>501(c)(3) Women-Led Nonprofit</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Hero Imagery Card -->
+            <div class="lg:col-span-5">
+              <div class="relative rounded-2xl overflow-hidden shadow-cardHover border-4 border-white bg-white">
+                <img
+                  src="https://images.unsplash.com/photo-1531983412531-1f49a365ffed?auto=format&fit=crop&w=1000&q=80"
+                  alt="Smiling mother holding her young child in warm natural light"
+                  onerror="this.src='https://placehold.co/800x650/073763/FFFFFF?text=Minority+Mothers+USA'"
+                  class="w-full h-[360px] sm:h-[430px] object-cover"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#073763]/80 via-transparent to-transparent"></div>
+                <div class="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur-md rounded-xl p-4 shadow-md border border-[#e5eaf0]">
+                  <p class="text-xs font-bold uppercase tracking-wider text-[#8B5496]">SUPPORT WITHOUT BARRIERS PROMISE </p>
+                  <p class="text-sm font-semibold text-[#073763] mt-0.5">
+                    "Whether a mother comes in for infant formula, rental aid, or business coaching, she gets a dedicated team walking beside her entire family."
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Step Pathway Strip: Emergency -> Recovery -> Self-Sufficiency -->
+      <div class="bg-white border-b border-[#e5eaf0] py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 md:grid-cols-11 gap-6 items-center">
+            <!-- Step 1: Emergency -->
+            <div class="md:col-span-3 bg-[#f7fbfe] border border-[#e5eaf0] rounded-2xl p-6 shadow-card text-center hover:border-[#0FA8E1] transition">
+              <div class="w-12 h-12 mx-auto rounded-xl bg-[#8B5496]/12 text-[#8B5496] flex items-center justify-center mb-3">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m0-10.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.75c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.57-.598-3.75h-.152c-3.196 0-6.1-1.249-8.25-3.286zm0 13.036h.008v.008H12v-.008z"/></svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-[#8B5496]">Phase 01</span>
+              <h3 class="text-xl font-bold text-[#073763] mt-1">Emergency</h3>
+              <p class="text-sm text-[#334155] mt-2">Immediate safety, emergency shelter, culturally familiar groceries, and urgent maternal triage.</p>
+            </div>
+
+            <!-- Arrow 1 -->
+            <div class="md:col-span-1 flex justify-center">
+              <div class="w-10 h-10 rounded-full bg-[#F0F5FA] text-[#0FA8E1] flex items-center justify-center rotate-90 md:rotate-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+              </div>
+            </div>
+
+            <!-- Step 2: Recovery -->
+            <div class="md:col-span-3 bg-[#f7fbfe] border border-[#e5eaf0] rounded-2xl p-6 shadow-card text-center hover:border-[#0FA8E1] transition">
+              <div class="w-12 h-12 mx-auto rounded-xl bg-[#0FA8E1]/15 text-[#0FA8E1] flex items-center justify-center mb-3">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"/></svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-[#0FA8E1]">Phase 02</span>
+              <h3 class="text-xl font-bold text-[#073763] mt-1">Recovery</h3>
+              <p class="text-sm text-[#334155] mt-2">Rental &amp; utility navigation, postpartum doula care, trauma-informed counseling, and childcare access.</p>
+            </div>
+
+            <!-- Arrow 2 -->
+            <div class="md:col-span-1 flex justify-center">
+              <div class="w-10 h-10 rounded-full bg-[#F0F5FA] text-[#0FA8E1] flex items-center justify-center rotate-90 md:rotate-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+              </div>
+            </div>
+
+            <!-- Step 3: Self-Sufficiency -->
+            <div class="md:col-span-3 bg-[#f7fbfe] border border-[#e5eaf0] rounded-2xl p-6 shadow-card text-center hover:border-[#0FA8E1] transition">
+              <div class="w-12 h-12 mx-auto rounded-xl bg-[#073763]/10 text-[#073763] flex items-center justify-center mb-3">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941"/></svg>
+              </div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-[#073763]">Phase 03</span>
+              <h3 class="text-xl font-bold text-[#073763] mt-1">Self-Sufficiency</h3>
+              <p class="text-sm text-[#334155] mt-2">Small business incubation, career credentials, financial coaching, and generational wealth building.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- "How We Help" Interactive 3D Flip-Card Grid (Matching Isuroon's Flip-Box Widgets) -->
+      <div class="bg-[#F0F5FA] py-16 sm:py-20 border-b border-[#e5eaf0]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-3xl mx-auto mb-12">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-[#0FA8E1]">Holistic 7-Pillar Care Model</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#073763] mt-2">How We Help</h2>
+            <p class="text-base text-[#334155] mt-3">
+              Hover or tap any card below to explore our culturally tailored programs—and click to connect directly with a care navigator.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Card 1: Maternal & Child Health -->
+            <div class="flip-card" tabindex="0" onclick="navigateTo('programs', 'maternal')">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <div class="w-16 h-16 rounded-2xl bg-[#F0F5FA] text-[#0FA8E1] flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#073763]">Maternal &amp; Child Health</h3>
+                  <p class="text-xs font-semibold text-[#8B5496] mt-2">Doula Support &amp; Birth Equity</p>
+                  <span class="mt-4 text-xs text-[#334155] flex items-center gap-1">Hover or tap to explore <span class="text-[#0FA8E1] font-bold">↻</span></span>
+                </div>
+                <div class="flip-card-back">
+                  <h4 class="text-lg font-bold text-white mb-2">Maternal &amp; Child Health</h4>
+                  <p class="text-sm text-white/90 leading-relaxed mb-4">
+                    Culturally matched perinatal doulas, lactation consulting, pediatric wellness navigation, and maternal mortality prevention.
+                  </p>
+                  <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0FA8E1] text-white text-xs font-bold">
+                    Explore Program »
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2: Housing Stability -->
+            <div class="flip-card" tabindex="0" onclick="navigateTo('programs', 'housing')">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <div class="w-16 h-16 rounded-2xl bg-[#F0F5FA] text-[#073763] flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 21v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21m0 0h4.5V3.545M12.75 21h7.5V10.75M2.25 21h1.5m18 0h-18M2.25 9l4.5-1.636M18.75 3l-1.5.545m0 6.205l3 1m1.5.5l-1.5-.5M6.75 7.364V3h-3v18m3-13.636l10.5-3.819"/></svg>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#073763]">Housing Stability</h3>
+                  <p class="text-xs font-semibold text-[#8B5496] mt-2">Eviction Prevention &amp; Rapid Rehousing</p>
+                  <span class="mt-4 text-xs text-[#334155] flex items-center gap-1">Hover or tap to explore <span class="text-[#0FA8E1] font-bold">↻</span></span>
+                </div>
+                <div class="flip-card-back">
+                  <h4 class="text-lg font-bold text-white mb-2">Housing Stability</h4>
+                  <p class="text-sm text-white/90 leading-relaxed mb-4">
+                    Emergency rental and utility relief, landlord mediation, tenant rights advocacy, and long-term affordable housing placement.
+                  </p>
+                  <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0FA8E1] text-white text-xs font-bold">
+                    Explore Program »
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3: Culturally Appropriate Food Assistance -->
+            <div class="flip-card" tabindex="0" onclick="navigateTo('programs', 'food')">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <div class="w-16 h-16 rounded-2xl bg-[#F0F5FA] text-[#0FA8E1] flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"/></svg>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#073763]">Culturally Appropriate Food</h3>
+                  <p class="text-xs font-semibold text-[#8B5496] mt-2">Halal, Heritage &amp; Infant Nutrition</p>
+                  <span class="mt-4 text-xs text-[#334155] flex items-center gap-1">Hover or tap to explore <span class="text-[#0FA8E1] font-bold">↻</span></span>
+                </div>
+                <div class="flip-card-back">
+                  <h4 class="text-lg font-bold text-white mb-2">Culturally Appropriate Food</h4>
+                  <p class="text-sm text-white/90 leading-relaxed mb-4">
+                    Dignified family food markets stocked with halal meats, fresh produce, heritage staples, baby formula, and SNAP/WIC enrollment.
+                  </p>
+                  <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0FA8E1] text-white text-xs font-bold">
+                    Explore Program »
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 4: Behavioral & Mental Health -->
+            <div class="flip-card" tabindex="0" onclick="navigateTo('programs', 'mental')">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <div class="w-16 h-16 rounded-2xl bg-[#F0F5FA] text-[#8B5496] flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/></svg>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#073763]">Behavioral &amp; Mental Health</h3>
+                  <p class="text-xs font-semibold text-[#8B5496] mt-2">Stigma-Free Healing Circles</p>
+                  <span class="mt-4 text-xs text-[#334155] flex items-center gap-1">Hover or tap to explore <span class="text-[#0FA8E1] font-bold">↻</span></span>
+                </div>
+                <div class="flip-card-back">
+                  <h4 class="text-lg font-bold text-white mb-2">Behavioral &amp; Mental Health</h4>
+                  <p class="text-sm text-white/90 leading-relaxed mb-4">
+                    Bilingual trauma-informed therapy, postpartum depression care, peer mother support circles, and culturally grounded wellness.
+                  </p>
+                  <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0FA8E1] text-white text-xs font-bold">
+                    Explore Program »
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 5: Youth & Parenting Support -->
+            <div class="flip-card" tabindex="0" onclick="navigateTo('programs', 'youth')">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <div class="w-16 h-16 rounded-2xl bg-[#F0F5FA] text-[#073763] flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/></svg>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#073763]">Youth &amp; Parenting Support</h3>
+                  <p class="text-xs font-semibold text-[#8B5496] mt-2">Two-Generation Family Success</p>
+                  <span class="mt-4 text-xs text-[#334155] flex items-center gap-1">Hover or tap to explore <span class="text-[#0FA8E1] font-bold">↻</span></span>
+                </div>
+                <div class="flip-card-back">
+                  <h4 class="text-lg font-bold text-white mb-2">Youth &amp; Parenting Support</h4>
+                  <p class="text-sm text-white/90 leading-relaxed mb-4">
+                    Early childhood readiness, school advocacy workshops, teen mentorship, and positive culturally rooted parenting cohorts.
+                  </p>
+                  <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0FA8E1] text-white text-xs font-bold">
+                    Explore Program »
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 6: Women's Entrepreneurship & Economic Mobility -->
+            <div class="flip-card" tabindex="0" onclick="navigateTo('programs', 'economic')">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <div class="w-16 h-16 rounded-2xl bg-[#F0F5FA] text-[#0FA8E1] flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 00.75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 00-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0112 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 01-.673-.38m0 0A2.18 2.18 0 013 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 013.413-.387m7.5 0V5.25A2.25 2.25 0 0013.5 3h-3a2.25 2.25 0 00-2.25 2.25v.894m7.5 0a48.667 48.667 0 00-7.5 0"/></svg>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#073763]">Women's Economic Mobility</h3>
+                  <p class="text-xs font-semibold text-[#8B5496] mt-2">Micro-Business &amp; Career Pathways</p>
+                  <span class="mt-4 text-xs text-[#334155] flex items-center gap-1">Hover or tap to explore <span class="text-[#0FA8E1] font-bold">↻</span></span>
+                </div>
+                <div class="flip-card-back">
+                  <h4 class="text-lg font-bold text-white mb-2">Economic Mobility</h4>
+                  <p class="text-sm text-white/90 leading-relaxed mb-4">
+                    Mother-owned business incubators, micro-grant access, digital literacy, job placement, and family asset building.
+                  </p>
+                  <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0FA8E1] text-white text-xs font-bold">
+                    Explore Program »
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 7: Emergency & Safety Advocacy -->
+            <div class="flip-card" tabindex="0" onclick="navigateTo('programs', 'safety')">
+              <div class="flip-card-inner">
+                <div class="flip-card-front">
+                  <div class="w-16 h-16 rounded-2xl bg-[#F0F5FA] text-[#8B5496] flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#073763]">Emergency &amp; Safety Advocacy</h3>
+                  <p class="text-xs font-semibold text-[#8B5496] mt-2">24/7 Confidential Survivor Care</p>
+                  <span class="mt-4 text-xs text-[#334155] flex items-center gap-1">Hover or tap to explore <span class="text-[#0FA8E1] font-bold">↻</span></span>
+                </div>
+                <div class="flip-card-back">
+                  <h4 class="text-lg font-bold text-white mb-2">Emergency &amp; Safety Advocacy</h4>
+                  <p class="text-sm text-white/90 leading-relaxed mb-4">
+                    Culturally specific domestic violence safety planning, legal accompaniment, emergency relocation, and survivor healing.
+                  </p>
+                  <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#0FA8E1] text-white text-xs font-bold">
+                    Explore Program »
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 8: Care Navigation (Support Without Barriers Intake) -->
+            <div class="flip-card" tabindex="0" onclick="openSupportModal('Whole-Family Care Navigation')">
+              <div class="flip-card-inner">
+                <div class="flip-card-front border-2 border-[#0FA8E1]/40 bg-gradient-to-b from-white to-[#f7fbfe]">
+                  <div class="w-16 h-16 rounded-2xl bg-[#073763] text-white flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+                  </div>
+                  <h3 class="text-lg font-bold text-[#073763]">Support Without Barriers Navigation</h3>
+                  <p class="text-xs font-semibold text-[#0FA8E1] mt-2">Not Sure Where to Start?</p>
+                  <span class="mt-4 text-xs text-[#334155] flex items-center gap-1">Hover or tap to connect <span class="text-[#0FA8E1] font-bold">↻</span></span>
+                </div>
+                <div class="flip-card-back">
+                  <h4 class="text-lg font-bold text-white mb-2">Support Without Barriers Intake</h4>
+                  <p class="text-sm text-white/90 leading-relaxed mb-4">
+                    Tell us what your family is facing today. A dedicated bilingual Care Navigator will build one coordinated action plan with you.
+                  </p>
+                  <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-[#073763] text-xs font-bold">
+                    Request Support Now »
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- "Find stability and build toward what's next" 3-Column Pathway Cards -->
+      <div class="bg-white py-16 sm:py-20 border-b border-[#e5eaf0]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-12">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-[#8B5496]">Tailored to Every Stage</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#073763] mt-2">
+              Find stability and build toward what's next
+            </h2>
+            <p class="text-base text-[#334155] mt-3">
+              Every family enters through a different doorway. We meet mothers where they are—without judgment, red tape, or fragmented referrals.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Pathway Card 1: Emergency Support -->
+            <article class="bg-white rounded-2xl border border-[#e5eaf0] shadow-card hover:shadow-cardHover transition overflow-hidden flex flex-col">
+              <div class="h-52 overflow-hidden relative">
+                <img
+                  src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80"
+                  alt="Compassionate advocate listening attentively to a mother"
+                  onerror="this.src='https://placehold.co/600x400/073763/FFFFFF?text=Crisis+Support'"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#8B5496] text-white text-xs font-bold">Immediate Relief</span>
+              </div>
+              <div class="p-7 flex-1 flex flex-col justify-between">
+                <div>
+                  <h3 class="text-xl font-bold text-[#073763]">Emergency Support</h3>
+                  <p class="text-sm text-[#334155] mt-3 leading-relaxed">
+                    Rapid-response emergency shelter, domestic safety advocacy, urgent utility shutoff prevention, and culturally familiar food &amp; diaper kits within 24 hours.
+                  </p>
+                </div>
+                <div class="pt-6">
+                  <button onclick="openSupportModal('Emergency Support')" class="inline-flex items-center gap-1.5 text-[#073763] hover:text-[#0FA8E1] font-bold text-sm underline decoration-[#0FA8E1] decoration-2 underline-offset-4 transition">
+                    <span>Get immediate emergency help »</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Pathway Card 2: Recovery Support -->
+            <article class="bg-white rounded-2xl border border-[#e5eaf0] shadow-card hover:shadow-cardHover transition overflow-hidden flex flex-col">
+              <div class="h-52 overflow-hidden relative">
+                <img
+                  src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&q=80"
+                  alt="Mother and children smiling together at home"
+                  onerror="this.src='https://placehold.co/600x400/0FA8E1/FFFFFF?text=Stability+Support'"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#0FA8E1] text-white text-xs font-bold">Whole-Family Care</span>
+              </div>
+              <div class="p-7 flex-1 flex flex-col justify-between">
+                <div>
+                  <h3 class="text-xl font-bold text-[#073763]">Recovery Support</h3>
+                  <p class="text-sm text-[#334155] mt-3 leading-relaxed">
+                    Ongoing maternal and pediatric health navigation, postpartum doulas, trauma-informed mental wellness, rental stabilization, and school readiness support.
+                  </p>
+                </div>
+                <div class="pt-6">
+                  <button onclick="navigateTo('programs')" class="inline-flex items-center gap-1.5 text-[#073763] hover:text-[#0FA8E1] font-bold text-sm underline decoration-[#0FA8E1] decoration-2 underline-offset-4 transition">
+                    <span>Explore stabilization services »</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Pathway Card 3: Self-Sufficiency Support -->
+            <article class="bg-white rounded-2xl border border-[#e5eaf0] shadow-card hover:shadow-cardHover transition overflow-hidden flex flex-col">
+              <div class="h-52 overflow-hidden relative">
+                <img
+                  src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=800&q=80"
+                  alt="Minority women entrepreneurs collaborating on business plans"
+                  onerror="this.src='https://placehold.co/600x400/073763/FFFFFF?text=Self+Sufficiency'"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                />
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#073763] text-white text-xs font-bold">Economic Power</span>
+              </div>
+              <div class="p-7 flex-1 flex flex-col justify-between">
+                <div>
+                  <h3 class="text-xl font-bold text-[#073763]">Self-Sufficiency Support</h3>
+                  <p class="text-sm text-[#334155] mt-3 leading-relaxed">
+                    Small-business incubation, seed micro-grants, living-wage career credentials, credit building, and leadership fellowships for minority mothers.
+                  </p>
+                </div>
+                <div class="pt-6">
+                  <button onclick="navigateTo('programs', 'economic')" class="inline-flex items-center gap-1.5 text-[#073763] hover:text-[#0FA8E1] font-bold text-sm underline decoration-[#0FA8E1] decoration-2 underline-offset-4 transition">
+                    <span>Launch your next chapter »</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- "Life is connected. Our support is too." Split Feature Section -->
+      <div class="bg-[#f7fbfe] py-16 sm:py-20 border-b border-[#e5eaf0]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            <div class="lg:col-span-6">
+              <div class="relative rounded-2xl overflow-hidden shadow-cardHover border border-[#e5eaf0]">
+                <img
+                  src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1000&q=80"
+                  alt="Diverse group of women and mothers supporting one another in community"
+                  onerror="this.src='https://placehold.co/800x600/F0F5FA/073763?text=Community+Sisterhood'"
+                  class="w-full h-[360px] sm:h-[420px] object-cover"
+                />
+              </div>
+            </div>
+            <div class="lg:col-span-6 space-y-5">
+              <span class="text-xs font-extrabold uppercase tracking-widest text-[#0FA8E1]">Our Philosophy</span>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-[#073763] leading-tight">
+                Life is connected. Our support is too.
+              </h2>
+              <p class="text-base text-[#334155] leading-relaxed">
+                A mother cannot focus on job training if her baby lacks formula, her family faces eviction, or health providers dismiss her voice. Traditional systems force families to tell their trauma ten different times at ten separate agencies.
+              </p>
+              <p class="text-base text-[#334155] leading-relaxed">
+                At <strong class="text-[#073763]">Minority Mothers USA</strong>, one doorway connects a mother to a unified care team that speaks her language, honors her cultural traditions, and coordinates housing, maternal health, food security, and economic opportunity in a single personalized plan.
+              </p>
+              <div class="pt-3 flex flex-wrap gap-4">
+                <button onclick="navigateTo('about')" class="px-6 py-3 rounded-full bg-[#073763] hover:bg-[#052747] text-white font-bold text-sm transition">
+                  Learn About Our Model
+                </button>
+                <button onclick="openSupportModal()" class="px-6 py-3 rounded-full bg-white hover:bg-[#F0F5FA] text-[#073763] border border-[#cbd9e8] font-bold text-sm transition">
+                  Talk to a Care Navigator
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- "Our Impact" Animated Counter Strip -->
+      <div class="bg-[#073763] text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-[#0FA8E1]">Measurable Community Outcomes</span>
+              <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Our Impact</h2>
+            </div>
+            <button onclick="navigateTo('impact')" class="self-start md:self-auto px-6 py-3 rounded-full bg-[#0FA8E1] hover:bg-[#087fae] text-white font-bold text-sm transition inline-flex items-center gap-2">
+              <span>See Our Impact</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white/8 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+              <div class="text-3xl sm:text-4xl font-extrabold text-[#0FA8E1] counter-num" data-target="18450">0</div>
+              <p class="text-base font-bold text-white mt-2">Mothers &amp; Family Members Reached</p>
+              <p class="text-xs text-white/75 mt-1">Across maternal health, food access, and advocacy</p>
+            </div>
+            <div class="bg-white/8 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+              <div class="text-3xl sm:text-4xl font-extrabold text-[#0FA8E1] counter-num" data-target="4320">0</div>
+              <p class="text-base font-bold text-white mt-2">Households Stabilized</p>
+              <p class="text-xs text-white/75 mt-1">Preventing eviction and securing safe family housing</p>
+            </div>
+            <div class="bg-white/8 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+              <div class="text-3xl sm:text-4xl font-extrabold text-[#0FA8E1] counter-num" data-target="94" data-suffix="%">0%</div>
+              <p class="text-base font-bold text-white mt-2">Healthy Birth Outcomes</p>
+              <p class="text-xs text-white/75 mt-1">Among mothers paired with culturally matched doulas</p>
+            </div>
+            <div class="bg-white/8 backdrop-blur-sm border border-white/15 rounded-2xl p-6">
+              <div class="text-3xl sm:text-4xl font-extrabold text-[#0FA8E1] counter-num" data-target="145">0</div>
+              <p class="text-base font-bold text-white mt-2">Communities &amp; Zip Codes Served</p>
+              <p class="text-xs text-white/75 mt-1">Supported in 14+ languages by trusted navigators</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- "Be part of the change" 2-Column Partner & Support Cards -->
+      <div class="bg-[#F0F5FA] py-16 sm:py-20 border-b border-[#e5eaf0]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-[#8B5496]">Join the Movement</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#073763] mt-2">Be part of the change</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Card 1: Partner with Minority Mothers USA -->
+            <div class="bg-white rounded-2xl p-8 sm:p-10 border border-[#e5eaf0] shadow-card flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-[#F0F5FA] text-[#073763] flex items-center justify-center mb-5">
+                  <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg>
+                </div>
+                <h3 class="text-2xl font-bold text-[#073763]">Partner with Minority Mothers USA</h3>
+                <p class="text-base text-[#334155] mt-3 leading-relaxed">
+                  Hospitals, school districts, employers, philanthropy, and civic leaders collaborate with us to close maternal health gaps, expand warm referral pathways, or serve on our Board of Directors.
+                </p>
+              </div>
+              <div class="pt-7 flex flex-wrap gap-3">
+                <button onclick="navigateTo('involved')" class="px-6 py-3 rounded-full bg-[#073763] hover:bg-[#052747] text-white font-bold text-sm transition">
+                  Become a Partner
+                </button>
+                <button onclick="navigateTo('board', 'board-form-section')" class="px-6 py-3 rounded-full bg-[#F0F5FA] hover:bg-[#e1ecf7] text-[#073763] font-bold text-sm transition">
+                  Apply for Board Service »
+                </button>
+              </div>
+            </div>
+
+            <!-- Card 2: Support the work -->
+            <div class="bg-white rounded-2xl p-8 sm:p-10 border border-[#e5eaf0] shadow-card flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-[#0FA8E1]/15 text-[#0FA8E1] flex items-center justify-center mb-5">
+                  <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/></svg>
+                </div>
+                <h3 class="text-2xl font-bold text-[#073763]">Support the work</h3>
+                <p class="text-base text-[#334155] mt-3 leading-relaxed">
+                  Your tax-deductible contribution funds emergency diaper and food deliveries, doula stipends, rental stability grants, and entrepreneurship seed capital for minority mothers.
+                </p>
+              </div>
+              <div class="pt-7 flex flex-wrap gap-3">
+                <button onclick="openDonateModal()" class="px-6 py-3 rounded-full bg-[#0FA8E1] hover:bg-[#087fae] text-white font-bold text-sm transition">
+                  Make a Gift Today
+                </button>
+                <button onclick="navigateTo('involved')" class="px-6 py-3 rounded-full bg-[#F0F5FA] hover:bg-[#e1ecf7] text-[#073763] font-bold text-sm transition">
+                  Volunteer With Us »
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Crisis Support Banner -->
+      <div class="bg-gradient-to-r from-[#8B5496] via-[#733f7d] to-[#073763] text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-6">
+          <div class="text-center lg:text-left">
+            <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-xs font-bold uppercase tracking-wider mb-2">24/7 Confidential Helpline</span>
+            <h3 class="text-2xl sm:text-3xl font-extrabold">Need immediate safety, shelter, or crisis support?</h3>
+            <p class="text-sm sm:text-base text-white/90 mt-1">
+              You are never alone. Every conversation is 100% confidential, culturally affirming, and available in multiple languages.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+            <a href="tel:18005556684" class="px-6 py-3.5 rounded-full bg-white text-[#073763] hover:bg-[#F0F5FA] font-extrabold text-sm shadow-md transition flex items-center gap-2">
+              <svg class="w-4 h-4 text-[#8B5496]" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/></svg>
+              <span>Call (800) 555-MOTH</span>
+            </a>
+            <button onclick="openSupportModal('Urgent Crisis Support')" class="px-6 py-3.5 rounded-full bg-[#0FA8E1] hover:bg-[#087fae] text-white font-bold text-sm shadow-md transition">
+              Request Confidential Callback
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 2: ABOUT US PAGE
+    ==================================================================== -->
+    <section id="page-about" class="page-view">
+      <!-- Page Banner -->
+      <div class="bg-gradient-to-r from-[#073763] to-[#0b4d8a] text-white py-14 sm:py-18">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#0FA8E1]">Who We Are</span>
+          <h1 class="text-3xl sm:text-5xl font-extrabold mt-2">Rooted in Culture. Led by Mothers.</h1>
+          <p class="text-base sm:text-lg text-white/85 max-w-3xl mt-4 leading-relaxed">
+            Minority Mothers USA is a women-led 501(c)(3) organization dedicated to dismantling systemic barriers and building a unified, culturally responsive continuum of care for minority mothers and their families.
+          </p>
+        </div>
+      </div>
+
+      <!-- Mission & Vision Cards -->
+      <div id="mission-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="bg-white rounded-2xl p-8 border border-[#e5eaf0] shadow-card">
+            <span class="inline-block px-3 py-1 rounded-full bg-[#F0F5FA] text-[#0FA8E1] text-xs font-extrabold uppercase">Our Mission</span>
+            <h2 class="text-2xl font-bold text-[#073763] mt-3">Support Without Barriers for Any Mother or Family</h2>
+            <p class="text-base text-[#334155] mt-3 leading-relaxed">
+              To empower Black, Indigenous, immigrant, refugee, and women of color mothers to raise thriving children, lead productively in their communities, and achieve lasting health, housing stability, and economic self-determination through culturally grounded, whole-family navigation.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-8 border border-[#e5eaf0] shadow-card">
+            <span class="inline-block px-3 py-1 rounded-full bg-[#8B5496]/12 text-[#8B5496] text-xs font-extrabold uppercase">Our Vision</span>
+            <h2 class="text-2xl font-bold text-[#073763] mt-3">Thriving Mothers, Generational Equity</h2>
+            <p class="text-base text-[#334155] mt-3 leading-relaxed">
+              A nation where every minority mother experiences safe, dignified childbirth, stable housing, culturally affirming mental wellness, and boundless economic opportunity for generations to come.
+            </p>
+          </div>
+        </div>
+
+        <!-- Culturally Responsive Approach -->
+        <div id="values-section" class="mt-16 bg-[#F0F5FA] rounded-2xl p-8 sm:p-12 border border-[#e5eaf0]">
+          <div class="max-w-3xl mb-10">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-[#0FA8E1]">How We Work</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-[#073763] mt-2">Our Core Values &amp; Culturally Responsive Model</h2>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white rounded-xl p-6 border border-[#e5eaf0] shadow-sm">
+              <h3 class="text-lg font-bold text-[#073763]">1. Cultural Humility &amp; Dignity</h3>
+              <p class="text-sm text-[#334155] mt-2 leading-relaxed">We honor faith, language, dietary traditions, and ancestral wisdom as foundational assets—never barriers—to family healing.</p>
+            </div>
+            <div class="bg-white rounded-xl p-6 border border-[#e5eaf0] shadow-sm">
+              <h3 class="text-lg font-bold text-[#073763]">2. Two-Generation Impact</h3>
+              <p class="text-sm text-[#334155] mt-2 leading-relaxed">When a mother thrives, children excel. Every care plan simultaneously addresses maternal wellness and child development.</p>
+            </div>
+            <div class="bg-white rounded-xl p-6 border border-[#e5eaf0] shadow-sm">
+              <h3 class="text-lg font-bold text-[#073763]">3. Lived-Experience Leadership</h3>
+              <p class="text-sm text-[#334155] mt-2 leading-relaxed">Over 85% of our care navigators, doulas, and program directors are mothers from the exact communities we serve.</p>
+            </div>
+            <div class="bg-white rounded-xl p-6 border border-[#e5eaf0] shadow-sm">
+              <h3 class="text-lg font-bold text-[#073763]">4. Warm, Coordinated Care</h3>
+              <p class="text-sm text-[#334155] mt-2 leading-relaxed">One door, one team, one plan: we eliminate fragmented handoffs by coordinating internal programs and vetted partners.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leadership & Care Team -->
+        <div id="leadership-section" class="mt-16">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-widest text-[#8B5496]">Executive &amp; Program Leadership</span>
+              <h2 class="text-3xl font-extrabold text-[#073763] mt-2">Guided by Advocates, Clinicians &amp; Mothers</h2>
+            </div>
+            <button onclick="navigateTo('board')" class="px-5 py-2.5 rounded-full bg-[#073763] text-white text-sm font-bold hover:bg-[#052747] transition">
+              Meet Governance &amp; Board Application »
+            </button>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-2xl p-6 border border-[#e5eaf0] shadow-card text-center">
+              <img src="https://images.unsplash.com/photo-1589156280159-27698a70f29e?auto=format&fit=crop&w=500&q=80" alt="Executive Director" onerror="this.src='https://placehold.co/300x300/073763/FFFFFF?text=Executive+Director'" class="w-28 h-28 rounded-full mx-auto object-cover border-4 border-[#F0F5FA]" />
+              <h3 class="text-xl font-bold text-[#073763] mt-4">Amal Hasson, MPH</h3>
+              <p class="text-xs font-bold uppercase tracking-wider text-[#0FA8E1] mt-1">Founder &amp; Chair of Executive Director</p>
+              <p class="text-sm text-[#334155] mt-3">18+ years initiating,executing and advancing her own projects; maternal health equity, immigrant family stabilization, and community-led policy reform.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-[#e5eaf0] shadow-card text-center">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80" alt="Director of Maternal & Behavioral Health" onerror="this.src='https://placehold.co/300x300/0FA8E1/FFFFFF?text=Health+Director'" class="w-28 h-28 rounded-full mx-auto object-cover border-4 border-[#F0F5FA]" />
+              <h3 class="text-xl font-bold text-[#073763] mt-4">Luqman Ibrahim, PhD</h3>
+              <p class="text-xs font-bold uppercase tracking-wider text-[#0FA8E1] mt-1">Treasurer of Maternal &amp; Behavioral Health</p>
+              <p class="text-sm text-[#334155] mt-3">Bachelor of Science; skilled in financial management and budgeting.Perinatal psychologist overseeing bilingual trauma-informed therapy, doula training, and postpartum care circles.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-[#e5eaf0] shadow-card text-center">
+              <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=500&q=80" alt="Director of Family Stabilization & Mobility" onerror="this.src='https://placehold.co/300x300/8B5496/FFFFFF?text=Mobility+Director'" class="w-28 h-28 rounded-full mx-auto object-cover border-4 border-[#F0F5FA]" />
+              <h3 class="text-xl font-bold text-[#073763] mt-4">Safaa Ibrahim, MSW</h3>
+              <p class="text-xs font-bold uppercase tracking-wider text-[#0FA8E1] mt-1">Secretary of Family Stabilization &amp; Mobility</p>
+              <p class="text-sm text-[#334155] mt-3">Bachelor of Science; experienced in administration and recordkeeping. Leads housing advocacy, emergency stabilization funds, and our Women's Micro-Enterprise Incubator.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 3: PROGRAMS & SERVICES PAGE
+    ==================================================================== -->
+    <section id="page-programs" class="page-view">
+      <div class="bg-gradient-to-r from-[#073763] to-[#0b4d8a] text-white py-14 sm:py-18">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#0FA8E1]">Program Descriptions</span>
+          <h1 class="text-3xl sm:text-5xl font-extrabold mt-2">Whole-Family Programs &amp; Services</h1>
+          <p class="text-base sm:text-lg text-white/85 max-w-3xl mt-4 leading-relaxed">
+            Explore Minority Mothers USA's seven integrated program pillars designed to carry families from immediate crisis relief to lasting upward mobility.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <!-- Filter Tabs (All, Crisis, Stabilization, Upward Mobility) -->
+        <div class="flex flex-wrap items-center justify-between gap-4 pb-8 border-b border-[#e5eaf0]">
+          <div class="flex flex-wrap gap-2" role="tablist">
+            <button onclick="filterPrograms('all')" data-filter="all" class="prog-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-[#073763] text-white transition">
+              All 7 Pillars
+            </button>
+            <button onclick="filterPrograms('crisis')" data-filter="crisis" class="prog-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-[#F0F5FA] text-[#073763] hover:bg-[#e1ecf7] transition">
+              Crisis Response
+            </button>
+            <button onclick="filterPrograms('stabilization')" data-filter="stabilization" class="prog-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-[#F0F5FA] text-[#073763] hover:bg-[#e1ecf7] transition">
+              Stabilization
+            </button>
+            <button onclick="filterPrograms('mobility')" data-filter="mobility" class="prog-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-[#F0F5FA] text-[#073763] hover:bg-[#e1ecf7] transition">
+              Upward Mobility
+            </button>
+          </div>
+          <button onclick="openSupportModal()" class="px-5 py-2.5 rounded-full bg-[#0FA8E1] hover:bg-[#087fae] text-white text-sm font-bold transition">
+            Request Program Support »
+          </button>
+        </div>
+
+        <!-- Program Detail Cards Container -->
+        <div id="programs-list" class="mt-10 space-y-8">
+          <!-- Pillar 1: Maternal & Child Health -->
+          <div id="prog-maternal" data-stage="stabilization crisis" class="program-item bg-white rounded-2xl p-7 sm:p-9 border border-[#e5eaf0] shadow-card">
+            <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+              <div class="space-y-3 max-w-3xl">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-3 py-1 rounded-full bg-[#0FA8E1]/15 text-[#0FA8E1] text-xs font-extrabold uppercase">Pillar 01 • Stabilization &amp; Birth Equity</span>
+                </div>
+                <h2 class="text-2xl font-extrabold text-[#073763]">Maternal &amp; Child Health (Perinatal Doula &amp; Wellness Initiative)</h2>
+                <p class="text-base text-[#334155] leading-relaxed">
+                  Addressing the maternal health crisis among Black, Indigenous, and immigrant women through continuous, culturally matched perinatal support from pregnancy through the first year postpartum.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm text-[#1e293b]">
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Free certified community doulas for prenatal, birth &amp; postpartum visits</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Multilingual hospital advocacy &amp; birth-plan navigation</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Culturally affirming lactation consulting &amp; safe-sleep kits</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Pediatric developmental screenings &amp; Medicaid/CHIP enrollment</span></div>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <button onclick="openSupportModal('Maternal & Child Health')" class="w-full lg:w-auto px-6 py-3 rounded-full bg-[#073763] hover:bg-[#0FA8E1] text-white font-bold text-sm transition">
+                  Request Maternal Support
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 2: Housing Stability -->
+          <div id="prog-housing" data-stage="crisis stabilization" class="program-item bg-white rounded-2xl p-7 sm:p-9 border border-[#e5eaf0] shadow-card">
+            <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+              <div class="space-y-3 max-w-3xl">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-3 py-1 rounded-full bg-[#8B5496]/15 text-[#8B5496] text-xs font-extrabold uppercase">Pillar 02 • Crisis &amp; Stabilization</span>
+                </div>
+                <h2 class="text-2xl font-extrabold text-[#073763]">Housing &amp; Rental Stabilization Program</h2>
+                <p class="text-base text-[#334155] leading-relaxed">
+                  Keeping mothers and children safely housed through rapid eviction-prevention grants, landlord mediation, and long-term affordable housing navigation.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm text-[#1e293b]">
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Emergency rental arrears &amp; utility shutoff prevention</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Bilingual landlord mediation &amp; lease comprehension</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Rapid rehousing transition deposits for displaced families</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>First-time homebuyer readiness &amp; credit repair workshops</span></div>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <button onclick="openSupportModal('Housing & Rental Stability')" class="w-full lg:w-auto px-6 py-3 rounded-full bg-[#073763] hover:bg-[#0FA8E1] text-white font-bold text-sm transition">
+                  Request Housing Support
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 3: Culturally Appropriate Food Assistance -->
+          <div id="prog-food" data-stage="crisis stabilization" class="program-item bg-white rounded-2xl p-7 sm:p-9 border border-[#e5eaf0] shadow-card">
+            <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+              <div class="space-y-3 max-w-3xl">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-3 py-1 rounded-full bg-[#0FA8E1]/15 text-[#0FA8E1] text-xs font-extrabold uppercase">Pillar 03 • Nutrition &amp; Dignity</span>
+                </div>
+                <h2 class="text-2xl font-extrabold text-[#073763]">Culturally Appropriate Food &amp; Infant Nutrition Markets</h2>
+                <p class="text-base text-[#334155] leading-relaxed">
+                  Ensuring every family has dignified access to nourishing foods that respect religious and cultural dietary laws—including Halal meats, African, Caribbean, and Latinx staples, and infant formula.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm text-[#1e293b]">
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Weekly choice-based Halal &amp; heritage grocery pantries</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Home-delivered postpartum meal boxes for new mothers</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Emergency infant formula, diapers &amp; baby food bundles</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>On-site SNAP, WIC &amp; nutrition benefit enrollment</span></div>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <button onclick="openSupportModal('Culturally Appropriate Food Access')" class="w-full lg:w-auto px-6 py-3 rounded-full bg-[#073763] hover:bg-[#0FA8E1] text-white font-bold text-sm transition">
+                  Request Food Support
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 4: Behavioral & Mental Health -->
+          <div id="prog-mental" data-stage="stabilization" class="program-item bg-white rounded-2xl p-7 sm:p-9 border border-[#e5eaf0] shadow-card">
+            <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+              <div class="space-y-3 max-w-3xl">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-3 py-1 rounded-full bg-[#8B5496]/15 text-[#8B5496] text-xs font-extrabold uppercase">Pillar 04 • Emotional &amp; Trauma Healing</span>
+                </div>
+                <h2 class="text-2xl font-extrabold text-[#073763]">Behavioral &amp; Maternal Mental Wellness</h2>
+                <p class="text-base text-[#334155] leading-relaxed">
+                  Breaking stigma around maternal mental health through linguistically matched clinicians, postpartum mood disorder care, and peer-led sisterhood healing circles.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm text-[#1e293b]">
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>No-cost individual &amp; family trauma-informed counseling</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Postpartum anxiety &amp; depression screening and support</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Weekly Mother-to-Mother peer wellness circles with childcare</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Culturally grounded stress-reduction &amp; mindfulness workshops</span></div>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <button onclick="openSupportModal('Behavioral & Mental Health')" class="w-full lg:w-auto px-6 py-3 rounded-full bg-[#073763] hover:bg-[#0FA8E1] text-white font-bold text-sm transition">
+                  Request Wellness Support
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 5: Youth & Parenting Support -->
+          <div id="prog-youth" data-stage="stabilization mobility" class="program-item bg-white rounded-2xl p-7 sm:p-9 border border-[#e5eaf0] shadow-card">
+            <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+              <div class="space-y-3 max-w-3xl">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-3 py-1 rounded-full bg-[#0FA8E1]/15 text-[#0FA8E1] text-xs font-extrabold uppercase">Pillar 05 • Two-Generation Growth</span>
+                </div>
+                <h2 class="text-2xl font-extrabold text-[#073763]">Youth &amp; Culturally Rooted Parenting Support</h2>
+                <p class="text-base text-[#334155] leading-relaxed">
+                  Strengthening the bond between mothers and children while equipping families to navigate early learning, K-12 school advocacy, and positive youth identity.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm text-[#1e293b]">
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Early childhood literacy &amp; school readiness playgroups</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>IEP / 504 special education &amp; parent-school advocacy</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>After-school STEM, arts &amp; culturally affirming youth mentorship</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Childcare subsidy navigation for working &amp; student mothers</span></div>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <button onclick="openSupportModal('Youth & Parenting Support')" class="w-full lg:w-auto px-6 py-3 rounded-full bg-[#073763] hover:bg-[#0FA8E1] text-white font-bold text-sm transition">
+                  Request Family Support
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 6: Women's Entrepreneurship & Economic Mobility -->
+          <div id="prog-economic" data-stage="mobility" class="program-item bg-white rounded-2xl p-7 sm:p-9 border border-[#e5eaf0] shadow-card">
+            <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+              <div class="space-y-3 max-w-3xl">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-3 py-1 rounded-full bg-[#073763]/12 text-[#073763] text-xs font-extrabold uppercase">Pillar 06 • Upward Mobility</span>
+                </div>
+                <h2 class="text-2xl font-extrabold text-[#073763]">Women's Entrepreneurship &amp; Economic Mobility Hub</h2>
+                <p class="text-base text-[#334155] leading-relaxed">
+                  Fueling financial independence and generational wealth by equipping minority mothers to launch sustainable businesses or enter high-growth living-wage careers.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm text-[#1e293b]">
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>12-week Mother-Owned Small Business Incubator &amp; licensing aid</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Seed micro-grants ($1,000–$5,000) &amp; zero-interest capital links</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Healthcare, IT &amp; early-education career credential scholarships</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>1-on-1 financial coaching, tax prep &amp; matched savings accounts</span></div>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <button onclick="openSupportModal('Women\'s Economic Mobility')" class="w-full lg:w-auto px-6 py-3 rounded-full bg-[#073763] hover:bg-[#0FA8E1] text-white font-bold text-sm transition">
+                  Apply for Mobility Hub
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 7: Crisis & Safety Advocacy -->
+          <div id="prog-safety" data-stage="crisis" class="program-item bg-white rounded-2xl p-7 sm:p-9 border border-[#e5eaf0] shadow-card">
+            <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6">
+              <div class="space-y-3 max-w-3xl">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-3 py-1 rounded-full bg-[#8B5496]/15 text-[#8B5496] text-xs font-extrabold uppercase">Pillar 07 • Immediate Crisis &amp; Safety</span>
+                </div>
+                <h2 class="text-2xl font-extrabold text-[#073763]">Crisis &amp; Culturally Specific Safety Advocacy</h2>
+                <p class="text-base text-[#334155] leading-relaxed">
+                  Confidential, trauma-informed protection and legal accompaniment for mothers and children fleeing domestic violence, trafficking, or acute family emergencies.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-sm text-[#1e293b]">
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>24/7 bilingual crisis hotline &amp; personalized safety planning</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Emergency hotel/safe-home placement &amp; relocation logistics</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Court accompaniment, Orders for Protection &amp; immigration legal referrals</span></div>
+                  <div class="flex items-start gap-2"><span class="text-[#0FA8E1] font-bold">✓</span><span>Survivor economic empowerment &amp; long-term recovery support</span></div>
+                </div>
+              </div>
+              <div class="shrink-0">
+                <button onclick="openSupportModal('Crisis & Safety Advocacy')" class="w-full lg:w-auto px-6 py-3 rounded-full bg-[#8B5496] hover:bg-[#6f3e79] text-white font-bold text-sm transition">
+                  Confidential Safety Intake
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 4: BOARD & GOVERNANCE (BOARD QUALIFICATION FORM) PAGE
+    ==================================================================== -->
+    <section id="page-board" class="page-view">
+      <div class="bg-gradient-to-r from-[#073763] to-[#0b4d8a] text-white py-14 sm:py-18">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#0FA8E1]">Governance &amp; Stewardship</span>
+          <h1 class="text-3xl sm:text-5xl font-extrabold mt-2">Board of Directors &amp; Qualification Form</h1>
+          <p class="text-base sm:text-lg text-white/85 max-w-3xl mt-4 leading-relaxed">
+            Minority Mothers USA seeks mission-driven, strategic leaders to guide our fiduciary stewardship, expand national partnerships, and champion equity for minority mothers.
+          </p>
+        </div>
+      </div>
+
+      <div id="board-overview" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <!-- Governance Overview & Desired Competencies -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-14">
+          <div class="lg:col-span-6 bg-white rounded-2xl p-8 border border-[#e5eaf0] shadow-card">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-[#8B5496]">Board Charter &amp; Fiduciary Duties</span>
+            <h2 class="text-2xl font-extrabold text-[#073763] mt-2">Responsibilities of Board Service</h2>
+            <p class="text-sm sm:text-base text-[#334155] mt-3 leading-relaxed">
+              Members of the Minority Mothers USA Board of Directors serve a renewable 2-year term and uphold the highest standards of Duty of Care, Duty of Loyalty, and Duty of Obedience:
+            </p>
+            <ul class="mt-4 space-y-2.5 text-sm text-[#1e293b]">
+              <li class="flex items-start gap-2.5"><span class="text-[#0FA8E1] font-extrabold">•</span><span><strong>Strategic Oversight:</strong> Approve annual budgets, strategic multi-year plans, and whole-family program benchmarks.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#0FA8E1] font-extrabold">•</span><span><strong>Active Participation:</strong> Attend quarterly Board meetings (in-person or virtual) and serve on at least one standing committee (Governance, Finance, Development, or Program Equity).</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#0FA8E1] font-extrabold">•</span><span><strong>Resource Mobilization:</strong> Champion Minority Mothers USA within your network through annual "Give-or-Get" philanthropy and institutional introductions.</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-[#0FA8E1] font-extrabold">•</span><span><strong>Community Accountability:</strong> Ensure policies remain deeply rooted in the lived voices of minority mothers.</span></li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-6 bg-[#F0F5FA] rounded-2xl p-8 border border-[#e5eaf0]">
+            <span class="text-xs font-extrabold uppercase tracking-wider text-[#0FA8E1]">Candidate Profile</span>
+            <h2 class="text-2xl font-extrabold text-[#073763] mt-2">Desired Board Competencies</h2>
+            <p class="text-sm sm:text-base text-[#334155] mt-3 leading-relaxed">
+              We intentionally cultivate an inclusive, multidisciplinary board reflecting the communities we serve. Priority skill sets include:
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-5">
+              <div class="bg-white p-3.5 rounded-xl border border-[#e5eaf0]">
+                <p class="text-sm font-bold text-[#073763]">Maternal &amp; Public Health</p>
+                <p class="text-xs text-[#334155] mt-0.5">OB/GYN, midwifery, pediatrics, behavioral health, health systems</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-[#e5eaf0]">
+                <p class="text-sm font-bold text-[#073763]">Nonprofit Finance &amp; CPA</p>
+                <p class="text-xs text-[#334155] mt-0.5">Audit oversight, 501(c)(3) budgeting, grant compliance</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-[#e5eaf0]">
+                <p class="text-sm font-bold text-[#073763]">Legal &amp; Regulatory</p>
+                <p class="text-xs text-[#334155] mt-0.5">Nonprofit governance, housing law, employment &amp; risk</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-[#e5eaf0]">
+                <p class="text-sm font-bold text-[#073763]">Fundraising &amp; Philanthropy</p>
+                <p class="text-xs text-[#334155] mt-0.5">Major gifts, corporate CSR, foundation relations</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-[#e5eaf0]">
+                <p class="text-sm font-bold text-[#073763]">Lived Community Voice</p>
+                <p class="text-xs text-[#334155] mt-0.5">Alumnae mothers, grassroots organizers, cultural leaders</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-[#e5eaf0]">
+                <p class="text-sm font-bold text-[#073763]">Economic &amp; Housing Policy</p>
+                <p class="text-xs text-[#334155] mt-0.5">Workforce development, CDFIs, affordable housing</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Board Qualification & Application Form (Styled cleanly like Isuroon's WPCode/HireZoot form) -->
+        <div id="board-form-section" class="max-w-4xl mx-auto bg-white rounded-[16px] border border-[#e5eaf0] shadow-cardHover overflow-hidden">
+          <div class="bg-[#073763] text-white px-6 sm:px-10 py-7">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-[#0FA8E1]">Official Governance Application</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Minority Mothers USA — Board Qualification Form</h2>
+            <p class="text-sm text-white/85 mt-1.5">
+              Complete the qualification profile below to be reviewed by our Governance &amp; Nominating Committee.
+            </p>
+          </div>
+
+          <form id="board-qualification-form" onsubmit="handleBoardFormSubmit(event)" class="p-6 sm:p-10 space-y-7">
+            <!-- Section 1: Personal & Professional Information -->
+            <div>
+              <h3 class="text-lg font-bold text-[#073763] pb-2 border-b border-[#e5eaf0]">1. Candidate Information</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-4">
+                <div>
+                  <label class="block text-sm font-semibold text-[#1e293b] mb-1.5">Full Name *</label>
+                  <input type="text" name="fullName" required placeholder="e.g., Maya Lin-Carter, JD" class="brand-input" />
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-[#1e293b] mb-1.5">Pronouns (Optional)</label>
+                  <input type="text" name="pronouns" placeholder="e.g., She/Her, They/Them" class="brand-input" />
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-[#1e293b] mb-1.5">Email Address *</label>
+                  <input type="email" name="email" required placeholder="name@organization.org" class="brand-input" />
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-[#1e293b] mb-1.5">Phone Number *</label>
+                  <input type="tel" name="phone" required placeholder="(555) 234-5678" class="brand-input" />
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-[#1e293b] mb-1.5">Current Organization / Employer *</label>
+                  <input type="text" name="organization" required placeholder="Organization or Business Name" class="brand-input" />
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-[#1e293b] mb-1.5">Current Title / Role *</label>
+                  <input type="text" name="roleTitle" required placeholder="e.g., Vice President of Community Health" class="brand-input" />
+                </div>
+                <div class="sm:col-span-2">
+                  <label class="block text-sm font-semibold text-[#1e293b] mb-1.5">City, State &amp; LinkedIn Profile URL</label>
+                  <input type="text" name="locationLinkedin" placeholder="e.g., Minneapolis, MN — https://linkedin.com/in/..." class="brand-input" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 2: Areas of Expertise Checkboxes -->
+            <div>
+              <h3 class="text-lg font-bold text-[#073763] pb-2 border-b border-[#e5eaf0]">2. Areas of Expertise &amp; Qualifications *</h3>
+              <p class="text-xs text-[#334155] mt-1.5 mb-4">Select all competencies you bring to the Minority Mothers USA Board of Directors:</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-[#e5eaf0] hover:bg-[#F0F5FA] cursor-pointer text-sm font-medium">
+                  <input type="checkbox" name="expertise" value="Nonprofit Governance" class="w-4 h-4 accent-[#0FA8E1] rounded" />
+                  <span>Nonprofit Governance</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-[#e5eaf0] hover:bg-[#F0F5FA] cursor-pointer text-sm font-medium">
+                  <input type="checkbox" name="expertise" value="Maternal & Child Health" class="w-4 h-4 accent-[#0FA8E1] rounded" />
+                  <span>Maternal &amp; Child Health</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-[#e5eaf0] hover:bg-[#F0F5FA] cursor-pointer text-sm font-medium">
+                  <input type="checkbox" name="expertise" value="Finance, Accounting & Audit" class="w-4 h-4 accent-[#0FA8E1] rounded" />
+                  <span>Finance, Accounting &amp; Audit</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-[#e5eaf0] hover:bg-[#F0F5FA] cursor-pointer text-sm font-medium">
+                  <input type="checkbox" name="expertise" value="Fundraising & Philanthropy" class="w-4 h-4 accent-[#0FA8E1] rounded" />
+                  <span>Fundraising &amp; Philanthropy</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-[#e5eaf0] hover:bg-[#F0F5FA] cursor-pointer text-sm font-medium">
+                  <input type="checkbox" name="expertise" value="Legal & Regulatory Compliance" class="w-4 h-4 accent-[#0FA8E1] rounded" />
+                  <span>Legal &amp; Compliance</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-[#e5eaf0] hover:bg-[#F0F5FA] cursor-pointer text-sm font-medium">
+                  <input type="checkbox" name="expertise" value="Housing & Social Policy" class="w-4 h-4 accent-[#0FA8E1] rounded" />
+                  <span>Housing &amp; Social Policy</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-[#e5eaf0] hover:bg-[#F0F5FA] cursor-pointer text-sm font-medium">
+                  <input type="checkbox" name="expertise" value="Behavioral & Mental Wellness" class="w-4 h-4 accent-[#0FA8E1] rounded" />
+                  <span>Behavioral &amp; Mental Health</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-[#e5eaf0] hover:bg-[#F0F5FA] cursor-pointer text-sm font-medium">
+                  <input type="checkbox" name="expertise" value="Small Business & Economic Mobility" class="w-4 h-4 accent-[#0FA8E1] rounded" />
+                  <span>Economic Mobility / Business</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-[#e5eaf0] hover:bg-[#F0F5FA] cursor-pointer text-sm font-medium">
+                  <input type="checkbox" name="expertise" value="Lived Community Experience" class="w-4 h-4 accent-[#0FA8E1] rounded" />
+                  <span>Lived Community Experience</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Section 3: Board Experience & Vision -->
+            <div>
+              <h3 class="text-lg font-bold text-[#073763] pb-2 border-b border-[#e5eaf0]">3. Governance Experience &amp; Mission Alignment</h3>
+              <div class="space-y-4 mt-4">
+                <div>
+                  <label class="block text-sm font-semibold text-[#1e293b] mb-1.5">Prior Nonprofit Board, Advisory, or Community Leadership Experience *</label>
+                  <textarea name="boardExperience" rows="3" required placeholder="Describe any current or past board service, committee roles, or grassroots leadership..." class="brand-input"></textarea>
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-[#1e293b] mb-1.5">Why do you want to serve on the Minority Mothers USA Board of Directors? *</label>
+                  <textarea name="motivation" rows="3" required placeholder="Share your personal or professional connection to maternal equity and whole-family stabilization..." class="brand-input"></textarea>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-sm font-semibold text-[#1e293b] mb-1.5">Preferred Standing Committee</label>
+                    <select name="committee" class="brand-input">
+                      <option value="Governance & Nominating">Governance &amp; Nominating Committee</option>
+                      <option value="Finance & Audit">Finance &amp; Audit Committee</option>
+                      <option value="Development & Partnerships">Development &amp; Partnerships Committee</option>
+                      <option value="Program & Maternal Equity">Program &amp; Maternal Equity Committee</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-sm font-semibold text-[#1e293b] mb-1.5">How did you hear about Board service?</label>
+                    <input type="text" name="referralSource" placeholder="e.g., Current Board Member, Community Event, Website" class="brand-input" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 4: Commitment Confirmation -->
+            <div class="bg-[#F0F5FA] rounded-xl p-5 border border-[#d6e4f2] space-y-3">
+              <label class="flex items-start gap-3 cursor-pointer">
+                <input type="checkbox" name="availabilityConfirm" required class="w-4 h-4 mt-1 accent-[#0FA8E1] rounded" />
+                <span class="text-sm text-[#1e293b]">
+                  <strong>Time &amp; Governance Commitment:</strong> I confirm my ability to attend quarterly Board meetings, participate in one standing committee (approx. 3–5 hours/month), and uphold Minority Mothers USA's conflict-of-interest and confidentiality policies. *
+                </span>
+              </label>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+              <p class="text-xs text-[#334155]">Submissions are reviewed confidentially by our Nominating Committee within 10 business days.</p>
+              <button type="submit" class="px-8 py-3.5 rounded-full bg-[#0FA8E1] hover:bg-[#087fae] text-white font-bold text-base shadow-md transition">
+                Submit Board Qualification Form »
+              </button>
+            </div>
+          </form>
+
+          <!-- Instant Submission Confirmation Preview (Hidden until submitted) -->
+          <div id="board-form-confirmation" class="hidden p-8 sm:p-12 bg-[#f7fbfe] border-t border-[#e5eaf0]">
+            <div class="max-w-2xl mx-auto text-center space-y-4">
+              <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto">
+                <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>
+              </div>
+              <span class="inline-block px-3 py-1 rounded-full bg-[#073763] text-white text-xs font-bold uppercase">Application Recorded</span>
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-[#073763]">Thank You for Stepping Forward to Lead</h3>
+              <p class="text-sm sm:text-base text-[#334155]">
+                Your Board Qualification Form has been received by the Minority Mothers USA Governance &amp; Nominating Committee. Below is a summary of your submission:
+              </p>
+              <div id="board-summary-box" class="text-left bg-white rounded-xl p-6 border border-[#d6e4f2] shadow-sm text-sm space-y-2 text-[#1e293b]"></div>
+              <div class="pt-4">
+                <button onclick="resetBoardForm()" class="px-6 py-2.5 rounded-full bg-[#073763] text-white text-sm font-bold hover:bg-[#0FA8E1] transition">
+                  Edit or Submit Another Application
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 5: IMPACT & GET INVOLVED PAGE
+    ==================================================================== -->
+    <section id="page-impact" class="page-view">
+      <div class="bg-gradient-to-r from-[#073763] to-[#0b4d8a] text-white py-14 sm:py-18">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#0FA8E1]">Data &amp; Stories of Resilience</span>
+          <h1 class="text-3xl sm:text-5xl font-extrabold mt-2">Our Community Impact</h1>
+          <p class="text-base sm:text-lg text-white/85 max-w-3xl mt-4 leading-relaxed">
+            When we invest in minority mothers with culturally responsive care, entire neighborhoods experience measurable gains in maternal health, housing retention, and family income.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+        <!-- Outcome Highlights -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white rounded-2xl p-8 border border-[#e5eaf0] shadow-card">
+            <div class="text-4xl font-extrabold text-[#0FA8E1]">94%</div>
+            <h3 class="text-xl font-bold text-[#073763] mt-2">Full-Term Healthy Deliveries</h3>
+            <p class="text-sm text-[#334155] mt-2 leading-relaxed">
+              Mothers paired with our bilingual community doulas experienced dramatically lower preterm birth rates and higher breastfeeding initiation than national averages.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-8 border border-[#e5eaf0] shadow-card">
+            <div class="text-4xl font-extrabold text-[#8B5496]">89%</div>
+            <h3 class="text-xl font-bold text-[#073763] mt-2">12-Month Housing Retention</h3>
+            <p class="text-sm text-[#334155] mt-2 leading-relaxed">
+              Families who received emergency rental stabilization and landlord mediation remained stably housed one full year after intake.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-8 border border-[#e5eaf0] shadow-card">
+            <div class="text-4xl font-extrabold text-[#073763]">310+</div>
+            <h3 class="text-xl font-bold text-[#073763] mt-2">Mother-Owned Businesses Launched</h3>
+            <p class="text-sm text-[#334155] mt-2 leading-relaxed">
+              Graduates of our Economic Mobility Hub registered LLCs, secured micro-grants, and increased average household income by 42%.
+            </p>
+          </div>
+        </div>
+
+        <!-- Voices of Mothers (Testimonials) -->
+        <div class="bg-[#F0F5FA] rounded-2xl p-8 sm:p-12 border border-[#e5eaf0]">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#073763] mb-8">Stories From Our Mothers</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <blockquote class="bg-white rounded-2xl p-7 border border-[#e5eaf0] shadow-sm">
+              <p class="text-base italic text-[#1e293b] leading-relaxed">
+                "When I was seven months pregnant and facing an eviction notice, I felt invisible. Minority Mothers USA assigned me one Care Navigator who spoke my language, stopped the eviction, paired me with a doula, and helped me launch my catering business six months later."
+              </p>
+              <footer class="mt-4 pt-4 border-t border-[#e5eaf0] flex items-center justify-between">
+                <div>
+                  <div class="font-bold text-[#073763]">Faduma A.</div>
+                  <div class="text-xs text-[#8B5496] font-semibold">Mother of Three &amp; Small Business Alumna</div>
+                </div>
+                <span class="text-xs font-bold text-[#0FA8E1]">Crisis → Upward Mobility</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="bg-white rounded-2xl p-7 border border-[#e5eaf0] shadow-sm">
+              <p class="text-base italic text-[#1e293b] leading-relaxed">
+                "After my son was born, I struggled with postpartum depression but feared judgment. The Mother-to-Mother wellness circle gave me a safe sisterhood where I didn't have to explain my culture—I could just heal."
+              </p>
+              <footer class="mt-4 pt-4 border-t border-[#e5eaf0] flex items-center justify-between">
+                <div>
+                  <div class="font-bold text-[#073763]">Carmen R.</div>
+                  <div class="text-xs text-[#8B5496] font-semibold">Perinatal Wellness Participant</div>
+                </div>
+                <span class="text-xs font-bold text-[#0FA8E1]">Maternal Mental Health</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 6: GET INVOLVED PAGE
+    ==================================================================== -->
+    <section id="page-involved" class="page-view">
+      <div class="bg-gradient-to-r from-[#073763] to-[#0b4d8a] text-white py-14 sm:py-18">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#0FA8E1]">Take Action</span>
+          <h1 class="text-3xl sm:text-5xl font-extrabold mt-2">Get Involved With Minority Mothers USA</h1>
+          <p class="text-base sm:text-lg text-white/85 max-w-3xl mt-4 leading-relaxed">
+            Whether you give monthly, volunteer at our culturally appropriate food markets, or establish an institutional partnership, you help ensure no mother walks alone.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+        <!-- Donation Impact Tiers -->
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#073763]">Direct Impact Giving Tiers</h2>
+          <p class="text-base text-[#334155] mt-2">Choose a giving level to fund immediate family stabilization:</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+            <div class="bg-white rounded-2xl p-6 border border-[#e5eaf0] shadow-card flex flex-col justify-between">
+              <div>
+                <span class="text-2xl font-extrabold text-[#0FA8E1]">$50</span>
+                <h3 class="text-lg font-bold text-[#073763] mt-2">Infant Essentials Kit</h3>
+                <p class="text-sm text-[#334155] mt-2">Provides a week of diapers, wipes, and infant formula for a newborn baby.</p>
+              </div>
+              <button onclick="openDonateModal(50)" class="mt-6 w-full py-2.5 rounded-full bg-[#F0F5FA] hover:bg-[#0FA8E1] text-[#073763] hover:text-white font-bold text-sm transition">Give $50</button>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-[#e5eaf0] shadow-card flex flex-col justify-between">
+              <div>
+                <span class="text-2xl font-extrabold text-[#0FA8E1]">$150</span>
+                <h3 class="text-lg font-bold text-[#073763] mt-2">Halal &amp; Heritage Food Box</h3>
+                <p class="text-sm text-[#334155] mt-2">Stocks a family of five with two weeks of culturally familiar groceries and fresh produce.</p>
+              </div>
+              <button onclick="openDonateModal(150)" class="mt-6 w-full py-2.5 rounded-full bg-[#F0F5FA] hover:bg-[#0FA8E1] text-[#073763] hover:text-white font-bold text-sm transition">Give $150</button>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border-2 border-[#0FA8E1] shadow-cardHover flex flex-col justify-between relative">
+              <span class="absolute -top-3 right-5 px-3 py-0.5 rounded-full bg-[#8B5496] text-white text-[11px] font-bold uppercase">Most Needed</span>
+              <div>
+                <span class="text-2xl font-extrabold text-[#0FA8E1]">$500</span>
+                <h3 class="text-lg font-bold text-[#073763] mt-2">Postpartum Doula Sponsorship</h3>
+                <p class="text-sm text-[#334155] mt-2">Funds culturally matched prenatal &amp; postpartum doula care for an expectant mother.</p>
+              </div>
+              <button onclick="openDonateModal(500)" class="mt-6 w-full py-2.5 rounded-full bg-[#0FA8E1] hover:bg-[#087fae] text-white font-bold text-sm transition">Give $500</button>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-[#e5eaf0] shadow-card flex flex-col justify-between">
+              <div>
+                <span class="text-2xl font-extrabold text-[#0FA8E1]">$1,200</span>
+                <h3 class="text-lg font-bold text-[#073763] mt-2">Eviction Prevention Grant</h3>
+                <p class="text-sm text-[#334155] mt-2">Keeps a mother and her children safely in their home during an acute financial crisis.</p>
+              </div>
+              <button onclick="openDonateModal(1200)" class="mt-6 w-full py-2.5 rounded-full bg-[#F0F5FA] hover:bg-[#0FA8E1] text-[#073763] hover:text-white font-bold text-sm transition">Give $1,200</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Volunteer & Partnership Form -->
+        <div class="bg-white rounded-2xl p-8 sm:p-10 border border-[#e5eaf0] shadow-card max-w-3xl mx-auto">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-[#8B5496]">Volunteer &amp; Institutional Partnerships</span>
+          <h2 class="text-2xl font-extrabold text-[#073763] mt-1">Partner or Volunteer With Our Team</h2>
+          <form onsubmit="handleSimpleFormSubmit(event, 'Thank you! Our Community Partnerships & Volunteer Coordinator will reach out within 2 business days.')" class="mt-6 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-sm font-semibold text-[#1e293b] mb-1">Full Name *</label>
+                <input type="text" required class="brand-input" placeholder="Your Name" />
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-[#1e293b] mb-1">Email Address *</label>
+                <input type="email" required class="brand-input" placeholder="you@example.com" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-[#1e293b] mb-1">How would you like to engage? *</label>
+              <select class="brand-input">
+                <option>Food Market &amp; Family Care Kit Volunteer</option>
+                <option>Healthcare / Clinic Referral Partner</option>
+                <option>Corporate Sponsorship / Employer Partner</option>
+                <option>Pro-Bono Legal, Accounting, or Doula Mentorship</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-[#1e293b] mb-1">Message / Availability</label>
+              <textarea rows="3" class="brand-input" placeholder="Tell us about your organization or availability..."></textarea>
+            </div>
+            <button type="submit" class="px-7 py-3 rounded-full bg-[#073763] hover:bg-[#0FA8E1] text-white font-bold text-sm transition">
+              Submit Inquiry »
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 7: CONTACT PAGE
+    ==================================================================== -->
+    <section id="page-contact" class="page-view">
+      <div class="bg-gradient-to-r from-[#073763] to-[#0b4d8a] text-white py-14 sm:py-18">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-[#0FA8E1]">Reach Out</span>
+          <h1 class="text-3xl sm:text-5xl font-extrabold mt-2">Contact Minority Mothers USA</h1>
+          <p class="text-base sm:text-lg text-white/85 max-w-3xl mt-4 leading-relaxed">
+            Visit our community family centers, call our 24/7 multilingual helpline, or send us a message below.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-5 space-y-6">
+            <div class="bg-white rounded-2xl p-6 border border-[#e5eaf0] shadow-card">
+              <h3 class="text-lg font-bold text-[#073763]">National Headquarters &amp; Family Hub</h3>
+              <p class="text-sm text-[#334155] mt-2">1600 E Lake Street, Suite 310<br />Minneapolis, MN 55407</p>
+              <p class="text-sm font-semibold text-[#073763] mt-3">Phone: (612) 555-0194</p>
+              <p class="text-sm font-semibold text-[#0FA8E1]">info@minoritymothersusa.org</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-[#e5eaf0] shadow-card">
+              <h3 class="text-lg font-bold text-[#073763]">Mid-Atlantic Regional Center</h3>
+              <p class="text-sm text-[#334155] mt-2">8400 Colesville Road, Suite 420<br />Silver Spring, MD 20910</p>
+              <p class="text-sm font-semibold text-[#073763] mt-3">Phone: (301) 555-0148</p>
+              <p class="text-sm font-semibold text-[#0FA8E1]">eastcoast@minoritymothersusa.org</p>
+            </div>
+            <div class="bg-[#F0F5FA] rounded-2xl p-6 border border-[#d6e4f2]">
+              <h3 class="text-lg font-bold text-[#073763]">Need Immediate Family Support?</h3>
+              <p class="text-sm text-[#334155] mt-1">Use our confidential One-Door Support Intake to connect directly with a Care Navigator.</p>
+              <button onclick="openSupportModal()" class="mt-4 px-5 py-2.5 rounded-full bg-[#0FA8E1] text-white text-sm font-bold hover:bg-[#087fae] transition">
+                Open Find Support Form »
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-white rounded-2xl p-8 border border-[#e5eaf0] shadow-card">
+            <h2 class="text-2xl font-extrabold text-[#073763]">Send Us a General Message</h2>
+            <form onsubmit="handleSimpleFormSubmit(event, 'Your message has been sent to Minority Mothers USA. A team member will respond shortly.')" class="mt-6 space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-sm font-semibold text-[#1e293b] mb-1">Your Name *</label>
+                  <input type="text" required class="brand-input" placeholder="Full Name" />
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-[#1e293b] mb-1">Email Address *</label>
+                  <input type="email" required class="brand-input" placeholder="email@domain.com" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-[#1e293b] mb-1">Subject *</label>
+                <input type="text" required class="brand-input" placeholder="How can we help?" />
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-[#1e293b] mb-1">Message *</label>
+                <textarea rows="4" required class="brand-input" placeholder="Write your message here..."></textarea>
+              </div>
+              <button type="submit" class="px-8 py-3.5 rounded-full bg-[#073763] hover:bg-[#0FA8E1] text-white font-bold text-sm transition">
+                Send Message »
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       MULTI-COLUMN FOOTER (MATCHING ISUROON DESIGN SYSTEM)
+  ====================================================================== -->
+  <footer class="bg-[#073763] text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+
+        <!-- Col 1: Brand, Tagline & Social Icons -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-[#0FA8E1] flex items-center justify-center">
+              <svg class="w-6 h-6 text-white" viewBox="0 0 36 36" fill="none">
+                <path d="M6 25C6 16.7157 11.3726 10 18 10C24.6274 10 30 16.7157 30 25" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+                <circle cx="14.5" cy="14" r="3.2" fill="#FFFFFF"/>
+                <path d="M9.5 27.5C9.5 22.8 11.8 19.5 15 19.5C18.2 19.5 20.5 22.8 20.5 27.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <div class="text-lg font-extrabold tracking-tight text-white">Minority Mothers <span class="text-[#0FA8E1]">USA</span></div>
+              <div class="text-[11px] uppercase tracking-wider text-[#0FA8E1] font-bold">TOGETHER IN MOTHERHOOD, STRONGER IN COMMUNITY.</div>
+            </div>
+          </div>
+          <p class="text-sm text-white/80 leading-relaxed">
+            Support Without Barriers for families. Culturally responsive health, housing, food security, mental wellness, and economic mobility for minority mothers nationwide.
+          </p>
+          <!-- Circular Social Icons -->
+          <div class="flex items-center gap-3 pt-2">
+            <a href="#facebook" onclick="event.preventDefault(); showToast('Opening Minority Mothers USA on Facebook')" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#0FA8E1] flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+            </a>
+            <a href="#instagram" onclick="event.preventDefault(); showToast('Opening Minority Mothers USA on Instagram')" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#0FA8E1] flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2zm-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z"/></svg>
+            </a>
+            <a href="#linkedin" onclick="event.preventDefault(); showToast('Opening Minority Mothers USA on LinkedIn')" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#0FA8E1] flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a href="#youtube" onclick="event.preventDefault(); showToast('Opening Minority Mothers USA on YouTube')" aria-label="YouTube" class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#0FA8E1] flex items-center justify-center transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Menu -->
+        <div class="lg:col-span-2 space-y-3">
+          <h4 class="text-sm font-extrabold uppercase tracking-wider text-[#0FA8E1]">Quick Menu</h4>
+          <ul class="space-y-2 text-sm text-white/85">
+            <li><button onclick="navigateTo('home')" class="hover:text-[#0FA8E1] transition">Home</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-[#0FA8E1] transition">About Us</button></li>
+            <li><button onclick="navigateTo('programs')" class="hover:text-[#0FA8E1] transition">Programs &amp; Services</button></li>
+            <li><button onclick="navigateTo('impact')" class="hover:text-[#0FA8E1] transition">Our Impact</button></li>
+            <li><button onclick="navigateTo('board')" class="hover:text-[#0FA8E1] transition">Board Qualification</button></li>
+            <li><button onclick="navigateTo('involved')" class="hover:text-[#0FA8E1] transition">Get Involved</button></li>
+            <li><button onclick="navigateTo('contact')" class="hover:text-[#0FA8E1] transition">Contact</button></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Regional Offices -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-sm font-extrabold uppercase tracking-wider text-[#0FA8E1]">Regional Hubs</h4>
+          <div class="space-y-3 text-sm text-white/85">
+            <div class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-[#0FA8E1] shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+              <span><strong>Midwest Hub:</strong> 3450 Lexington Avenue,N Suite 213, Shoreview, MN 55126</span>
+            </div>
+            <div class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-[#0FA8E1] shrink-0 mt-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+              <span><strong>East Coast Hub:</strong> 8400 Colesville Rd, Suite 420, Silver Spring, MD 20910</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#0FA8E1] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+              <span>(800) 555-MOTH (6684)</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#0FA8E1] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+              <span>info@minoritymothersusa.org</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 4: Newsletter Subscription -->
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="text-sm font-extrabold uppercase tracking-wider text-[#0FA8E1]">Stay Connected</h4>
+          <p class="text-sm text-white/80">
+            Receive stories of resilience, community resource alerts, and maternal policy updates.
+          </p>
+          <form onsubmit="handleNewsletterSubmit(event)" class="space-y-2.5 pt-1">
+            <input type="email" required placeholder="Enter your email address" class="w-full px-4 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/60 text-sm focus:outline-none focus:border-[#0FA8E1]" />
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-[#0FA8E1] hover:bg-[#087fae] text-white font-bold text-sm transition">
+              Subscribe to Updates
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright Bar -->
+    <div class="bg-[#052747] py-4 px-4 border-t border-white/10 text-xs text-white/75">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center">
+        <p>Copyright © 2026 Minority Mothers USA | All Rights Reserved. 501(c)(3) Nonprofit Organization.</p>
+        <div class="flex items-center gap-4">
+          <button onclick="showToast('Privacy & Client Confidentiality Policy: All client intake records are strictly encrypted and confidential.')" class="hover:text-[#0FA8E1] transition">Privacy &amp; Confidentiality</button>
+          <span>•</span>
+          <button onclick="navigateTo('board')" class="hover:text-[#0FA8E1] transition">Board Governance</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL 1: "FIND SUPPORT" ONE-DOOR INTAKE MODAL
+  ====================================================================== -->
+  <div id="support-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#073763]/65 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-xl w-full shadow-2xl border border-[#e5eaf0] overflow-hidden my-8 animate-[fadeSlideUp_0.25s_ease]">
+      <div class="bg-[#073763] text-white px-6 py-5 flex items-center justify-between">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-[#0FA8E1]">No Wrong Door Intake</span>
+          <h3 class="text-xl font-extrabold mt-0.5">Find Support — One Team, One Plan</h3>
+        </div>
+        <button onclick="closeSupportModal()" aria-label="Close modal" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+          ✕
+        </button>
+      </div>
+      <form onsubmit="handleSupportModalSubmit(event)" class="p-6 space-y-4">
+        <p class="text-xs sm:text-sm text-[#334155]">
+          Share a few details below. A multilingual Care Navigator will contact you confidentially within 1 business day (or within 2 hours for urgent crisis requests).
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block text-xs font-bold text-[#1e293b] mb-1">Your Name *</label>
+            <input type="text" required placeholder="First & Last Name" class="brand-input" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-[#1e293b] mb-1">Safe Phone Number *</label>
+            <input type="tel" required placeholder="(555) 000-0000" class="brand-input" />
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block text-xs font-bold text-[#1e293b] mb-1">Preferred Language</label>
+            <select class="brand-input">
+              <option>English</option>
+              <option>Spanish (Español)</option>
+              <option>Somali (Af-Soomaali)</option>
+              <option>Arabic (العربية)</option>
+              <option>Amharic / Oromo</option>
+              <option>French / Haitian Creole</option>
+              <option>Hmong / Karen</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-[#1e293b] mb-1">Primary Area of Need *</label>
+            <select id="support-need-select" class="brand-input">
+              <option value="Whole-Family Care Navigation">Whole-Family Care Navigation</option>
+              <option value="Crisis & Immediate Safety">Urgent Crisis / Safety Advocacy</option>
+              <option value="Maternal & Child Health">Maternal &amp; Child Health / Doula</option>
+              <option value="Housing & Rental Stability">Housing &amp; Rental Stabilization</option>
+              <option value="Culturally Appropriate Food Access">Culturally Appropriate Food &amp; Formula</option>
+              <option value="Behavioral & Mental Health">Behavioral &amp; Mental Wellness</option>
+              <option value="Youth & Parenting Support">Youth &amp; Parenting Support</option>
+              <option value="Women's Economic Mobility">Women's Economic Mobility / Business</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-[#1e293b] mb-1">How can our team best support your family right now?</label>
+          <textarea rows="3" placeholder="Optional details, best time to call, or whether text message is preferred..." class="brand-input"></textarea>
+        </div>
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button type="button" onclick="closeSupportModal()" class="px-5 py-2.5 rounded-full text-sm font-bold text-[#334155] hover:bg-[#F0F5FA]">Cancel</button>
+          <button type="submit" class="px-6 py-2.5 rounded-full bg-[#0FA8E1] hover:bg-[#087fae] text-white text-sm font-bold shadow">
+            Connect With a Navigator »
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 2: DONATE MODAL
+  ====================================================================== -->
+  <div id="donate-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#073763]/65 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-[#e5eaf0] overflow-hidden my-8 animate-[fadeSlideUp_0.25s_ease]">
+      <div class="bg-gradient-to-r from-[#073763] to-[#0FA8E1] text-white px-6 py-5 flex items-center justify-between">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-widest text-white/90">Invest in Minority Mothers</span>
+          <h3 class="text-xl font-extrabold mt-0.5">Make a Tax-Deductible Gift</h3>
+        </div>
+        <button onclick="closeDonateModal()" aria-label="Close donate modal" class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 flex items-center justify-center text-white">
+          ✕
+        </button>
+      </div>
+      <form onsubmit="handleDonateSubmit(event)" class="p-6 space-y-5">
+        <div class="grid grid-cols-4 gap-2.5">
+          <button type="button" onclick="selectDonateAmount(50)" class="donate-amt-btn py-2.5 rounded-xl border-2 border-[#e5eaf0] font-bold text-sm text-[#073763] hover:border-[#0FA8E1]">$50</button>
+          <button type="button" onclick="selectDonateAmount(150)" class="donate-amt-btn py-2.5 rounded-xl border-2 border-[#0FA8E1] bg-[#F0F5FA] font-bold text-sm text-[#073763]">$150</button>
+          <button type="button" onclick="selectDonateAmount(500)" class="donate-amt-btn py-2.5 rounded-xl border-2 border-[#e5eaf0] font-bold text-sm text-[#073763] hover:border-[#0FA8E1]">$500</button>
+          <button type="button" onclick="selectDonateAmount(1200)" class="donate-amt-btn py-2.5 rounded-xl border-2 border-[#e5eaf0] font-bold text-sm text-[#073763] hover:border-[#0FA8E1]">$1,200</button>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-[#1e293b] mb-1">Gift Amount (USD) *</label>
+          <input id="donate-amount-input" type="number" min="5" required value="150" class="brand-input font-bold text-lg text-[#073763]" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block text-xs font-bold text-[#1e293b] mb-1">Full Name *</label>
+            <input type="text" required placeholder="Donor Name" class="brand-input" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-[#1e293b] mb-1">Email for Tax Receipt *</label>
+            <input type="email" required placeholder="donor@email.com" class="brand-input" />
+          </div>
+        </div>
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button type="button" onclick="closeDonateModal()" class="px-5 py-2.5 rounded-full text-sm font-bold text-[#334155] hover:bg-[#F0F5FA]">Cancel</button>
+          <button type="submit" class="px-7 py-3 rounded-full bg-[#0FA8E1] hover:bg-[#087fae] text-white text-sm font-bold shadow">
+            Complete Donation »
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification Banner (Replaces alert() cleanly) -->
+  <div id="toast-banner" class="fixed bottom-5 right-5 z-50 hidden max-w-md bg-[#073763] text-white px-5 py-4 rounded-2xl shadow-2xl border border-[#0FA8E1]/40 flex items-start gap-3">
+    <span class="w-6 h-6 rounded-full bg-[#0FA8E1] text-white flex items-center justify-center shrink-0 text-xs font-bold mt-0.5">✓</span>
+    <p id="toast-message" class="text-sm font-medium leading-snug"></p>
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT: SPA MULTI-PAGE ROUTER, COUNTERS, FILTERS & FORMS
+  ====================================================================== -->
+  <script>
+    // Multi-Page Navigation Router
+    function navigateTo(pageId, targetAnchor = null) {
+      const validPages = ['home', 'about', 'programs', 'board', 'impact', 'involved', 'contact'];
+      const page = validPages.includes(pageId) ? pageId : 'home';
+
+      // Hide all pages and activate selected page
+      document.querySelectorAll('.page-view').forEach((el) => el.classList.remove('active'));
+      const activeEl = document.getElementById('page-' + page);
+      if (activeEl) activeEl.classList.add('active');
+
+      // Update active nav link styling
+      document.querySelectorAll('.nav-link').forEach((btn) => {
+        if (btn.dataset.nav === page) {
+          btn.classList.add('bg-[#F0F5FA]', 'text-[#0FA8E1]');
+        } else {
+          btn.classList.remove('bg-[#F0F5FA]', 'text-[#0FA8E1]');
+        }
+      });
+
+      // Update URL hash without jumping
+      history.replaceState(null, '', '#' + page);
+
+      // Handle program pillar deep-links or section scrolling
+      if (page === 'programs' && targetAnchor) {
+        const filterStages = ['all', 'crisis', 'stabilization', 'mobility'];
+        if (filterStages.includes(targetAnchor)) {
+          filterPrograms(targetAnchor);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+          filterPrograms('all');
+          setTimeout(() => {
+            const progCard = document.getElementById('prog-' + targetAnchor);
+            if (progCard) {
+              progCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              progCard.classList.add('ring-2', 'ring-[#0FA8E1]');
+              setTimeout(() => progCard.classList.remove('ring-2', 'ring-[#0FA8E1]'), 2200);
+            }
+          }, 80);
+        }
+      } else if (targetAnchor) {
+        setTimeout(() => {
+          const el = document.getElementById(targetAnchor);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 80);
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    // Mobile Menu Toggle
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      menu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    }
+
+    // Programs Filter Tabs
+    function filterPrograms(stage) {
+      document.querySelectorAll('.prog-filter-btn').forEach((btn) => {
+        if (btn.dataset.filter === stage) {
+          btn.className = 'prog-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-[#073763] text-white transition';
+        } else {
+          btn.className = 'prog-filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-[#F0F5FA] text-[#073763] hover:bg-[#e1ecf7] transition';
+        }
+      });
+
+      document.querySelectorAll('.program-item').forEach((card) => {
+        const stages = card.dataset.stage || '';
+        if (stage === 'all' || stages.includes(stage)) {
+          card.style.display = 'block';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Find Support Modal Controls
+    function openSupportModal(preselectNeed = 'Whole-Family Care Navigation') {
+      const modal = document.getElementById('support-modal');
+      const select = document.getElementById('support-need-select');
+      if (select && preselectNeed) {
+        for (let opt of select.options) {
+          if (opt.value.toLowerCase().includes(preselectNeed.toLowerCase()) || preselectNeed.toLowerCase().includes(opt.value.toLowerCase())) {
+            select.value = opt.value;
+            break;
+          }
+        }
+      }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeSupportModal() {
+      const modal = document.getElementById('support-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function handleSupportModalSubmit(e) {
+      e.preventDefault();
+      closeSupportModal();
+      e.target.reset();
+      showToast('Thank you! Your confidential intake has been assigned to a Minority Mothers USA Care Navigator.');
+    }
+
+    // Donate Modal Controls
+    function openDonateModal(amount = 150) {
+      selectDonateAmount(amount);
+      const modal = document.getElementById('donate-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDonateModal() {
+      const modal = document.getElementById('donate-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function selectDonateAmount(amt) {
+      document.getElementById('donate-amount-input').value = amt;
+      document.querySelectorAll('.donate-amt-btn').forEach((btn) => {
+        const val = parseInt(btn.textContent.replace(/[^0-9]/g, ''), 10);
+        if (val === amt) {
+          btn.className = 'donate-amt-btn py-2.5 rounded-xl border-2 border-[#0FA8E1] bg-[#F0F5FA] font-bold text-sm text-[#073763]';
+        } else {
+          btn.className = 'donate-amt-btn py-2.5 rounded-xl border-2 border-[#e5eaf0] font-bold text-sm text-[#073763] hover:border-[#0FA8E1]';
+        }
+      });
+    }
+
+    function handleDonateSubmit(e) {
+      e.preventDefault();
+      const amt = document.getElementById('donate-amount-input').value;
+      closeDonateModal();
+      e.target.reset();
+      showToast(`Thank you for your generous $${amt} gift to Minority Mothers USA! Your tax receipt has been emailed.`);
+    }
+
+    // Board Qualification Form Handler
+    function handleBoardFormSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const formData = new FormData(form);
+      const expertise = formData.getAll('expertise');
+
+      if (expertise.length === 0) {
+        showToast('Please select at least one Area of Expertise before submitting your Board Qualification Form.');
+        return;
+      }
+
+      const summaryHtml = `
+        <div><strong class="text-[#073763]">Candidate:</strong> ${escapeHtml(formData.get('fullName'))} (${escapeHtml(formData.get('roleTitle'))}, ${escapeHtml(formData.get('organization'))})</div>
+        <div><strong class="text-[#073763]">Contact:</strong> ${escapeHtml(formData.get('email'))} • ${escapeHtml(formData.get('phone'))}</div>
+        <div><strong class="text-[#073763]">Preferred Committee:</strong> ${escapeHtml(formData.get('committee'))}</div>
+        <div><strong class="text-[#073763]">Selected Competencies:</strong> ${expertise.map(escapeHtml).join(', ')}</div>
+      `;
+
+      document.getElementById('board-summary-box').innerHTML = summaryHtml;
+      form.classList.add('hidden');
+      document.getElementById('board-form-confirmation').classList.remove('hidden');
+      showToast('Board Qualification Form submitted successfully!');
+    }
+
+    function resetBoardForm() {
+      document.getElementById('board-form-confirmation').classList.add('hidden');
+      document.getElementById('board-qualification-form').classList.remove('hidden');
+    }
+
+    // Generic Form & Newsletter Handlers
+    function handleSimpleFormSubmit(e, msg) {
+      e.preventDefault();
+      e.target.reset();
+      showToast(msg);
+    }
+
+    function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Subscribed! Welcome to the Minority Mothers USA community newsletter.');
+    }
+
+    // Non-blocking Toast Helper
+    let toastTimer;
+    function showToast(message) {
+      const banner = document.getElementById('toast-banner');
+      const text = document.getElementById('toast-message');
+      text.textContent = message;
+      banner.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        banner.classList.add('hidden');
+      }, 5000);
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // Animated Impact Counters
+    function animateCounters() {
+      const counters = document.querySelectorAll('.counter-num');
+      counters.forEach((counter) => {
+        const target = parseInt(counter.dataset.target, 10);
+        const suffix = counter.dataset.suffix || '+';
+        const duration = 1400;
+        const startTime = performance.now();
+
+        function update(now) {
+          const elapsed = now - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = Math.floor(eased * target);
+          counter.textContent = current.toLocaleString() + suffix;
+          if (progress < 1) {
+            requestAnimationFrame(update);
+          } else {
+            counter.textContent = target.toLocaleString() + suffix;
+          }
+        }
+        requestAnimationFrame(update);
+      });
+    }
+
+    // Initialize on Load
+    window.addEventListener('DOMContentLoaded', () => {
+      const initialHash = window.location.hash.replace('#', '');
+      if (initialHash) {
+        navigateTo(initialHash);
+      } else {
+        navigateTo('home');
+      }
+      animateCounters();
+    });
+  </script>
+</body>
+</html>
