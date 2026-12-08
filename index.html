@@ -1848,10 +1848,11 @@
       </div>
       <form onsubmit="handleSupportModalSubmit(event)" class="p-6 space-y-4">
         <p class="text-xs sm:text-sm text-[#334155]">
-          Share a few details below. A multilingual Care Navigator will contact you confidentially within 1 business day (or within 2 hours for urgent crisis requests).
+          You do not have to navigate difficult situations alone. Whether you are experiencing workplace discrimination, employment challenges, housing insecurity, financial hardship, or family-related difficulties, Minority Mothers USA is here to help you identify appropriate support and resources.Share a few details below. A member of our support team will contact you confidentially within one business day. For urgent safety concerns, please indicate this in your request so your needs can be prioritised.
         </p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
           <div>
+			<label class="block text-xs font-bold text-[#1e293b] mb-1">Your Information</label>
             <label class="block text-xs font-bold text-[#1e293b] mb-1">Your Name *</label>
             <input type="text" required placeholder="First & Last Name" class="brand-input" />
           </div>
@@ -1871,25 +1872,30 @@
               <option>Amharic / Oromo</option>
               <option>French / Haitian Creole</option>
               <option>Hmong / Karen</option>
+			  <option>Other</option>
             </select>
           </div>
           <div>
             <label class="block text-xs font-bold text-[#1e293b] mb-1">Primary Area of Need *</label>
             <select id="support-need-select" class="brand-input">
-              <option value="Whole-Family Care Navigation">Whole-Family Care Navigation</option>
-              <option value="Crisis & Immediate Safety">Urgent Crisis / Safety Advocacy</option>
-              <option value="Maternal & Child Health">Maternal &amp; Child Health / Doula</option>
-              <option value="Housing & Rental Stability">Housing &amp; Rental Stabilization</option>
-              <option value="Culturally Appropriate Food Access">Culturally Appropriate Food &amp; Formula</option>
-              <option value="Behavioral & Mental Health">Behavioral &amp; Mental Wellness</option>
-              <option value="Youth & Parenting Support">Youth &amp; Parenting Support</option>
-              <option value="Women's Economic Mobility">Women's Economic Mobility / Business</option>
+              <option value="Workplace Discrimination/Harassment & Unfair Treatment">Workplace Discrimination/Harassment & Unfair Treatment</option>
+              <option value="Community Resources & General Support">Community Resources / General Support</option>
+              <option value="Employment Rights & Legal Guidance">Employment Rights &amp; Legal Guidance</option>
+              <option value="Workplace Safety Employee Protection">Workplace Safety &amp; Employee Protection</option>
+              <option value="Job Search, Career Development Skills Training">Job Search, Career Development &amp; Skills Training</option>
+              <option value="Wage & Inequality Employment Exploitation">Wage Inequality &amp; Employment Exploitation</option>
+              <option value="Youth & Parenting Support">Economic Empowerment &amp; Entrepreneurship</option>
+              <option value="Women's Economic Mobility">Financial Literacy / Household Stability</option>
+			  <option value="Housing & Rental Stabilisation">Housing &amp; Rental Stabilisation</option>
+			  <option value="Maternal & Child Wellbeing">Maternal &amp; Child Wellbeing</option>
+			  <option value="Mental Health & Emotional Support">Mental Health/Emotional Support</option>
+			  <option value="Urgent Labour Crisis & Safety Advocacy">Urgent Labour Crisis/Safety Advocacy</option>
             </select>
           </div>
         </div>
         <div>
-          <label class="block text-xs font-bold text-[#1e293b] mb-1">How can our team best support your family right now?</label>
-          <textarea rows="3" placeholder="Optional details, best time to call, or whether text message is preferred..." class="brand-input"></textarea>
+          <label class="block text-xs font-bold text-[#1e293b] mb-1">How Can We Best Support You?</label>
+          <textarea rows="3" placeholder="Please briefly describe your situation, the challenges you are facing, and the kind of assistance you are seeking." class="brand-input"></textarea>
         </div>
         <div class="flex items-center justify-end gap-3 pt-2">
           <button type="button" onclick="closeSupportModal()" class="px-5 py-2.5 rounded-full text-sm font-bold text-[#334155] hover:bg-[#F0F5FA]">Cancel</button>
